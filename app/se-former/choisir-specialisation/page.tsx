@@ -1,0 +1,119 @@
+import Link from 'next/link'
+
+export default function ChoisirSpecialisation() {
+  return (
+    <div className="container-custom py-12">
+      <div className="hero-section">
+        <div className="mb-8">
+          <nav className="text-sm text-gray-600 mb-4">
+            <Link href="/" className="hover:text-primary-600">Accueil</Link>
+            <span className="mx-2">/</span>
+            <Link href="/se-former" className="hover:text-primary-600">Se former</Link>
+            <span className="mx-2">/</span>
+            <span className="text-gray-900">Choisir sa spécialisation</span>
+          </nav>
+        </div>
+
+        <h1 className="text-4xl font-bold text-gray-900 mb-6">
+          Choisir sa spécialisation en traduction
+        </h1>
+
+        <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+          La spécialisation est un élément clé de la réussite en traduction. Elle permet de se différencier,
+          d'augmenter sa valeur sur le marché et de travailler sur des projets qui vous passionnent.
+          Voici comment identifier et développer votre domaine de prédilection.
+        </p>
+      </div>
+
+      <div className="prose max-w-none">
+
+        <h2>Pourquoi se spécialiser ?</h2>
+        <p>
+          La spécialisation présente plusieurs avantages :
+        </p>
+        <ul>
+          <li><strong>Meilleure rémunération</strong> : les traducteurs spécialisés peuvent facturer des tarifs plus élevés</li>
+          <li><strong>Crédibilité accrue</strong> : vous devenez l'expert reconnu dans votre domaine</li>
+          <li><strong>Travail plus intéressant</strong> : vous travaillez sur des sujets qui vous passionnent</li>
+          <li><strong>Moins de concurrence</strong> : vous vous positionnez sur un marché de niche</li>
+          <li><strong>Qualité supérieure</strong> : votre expertise vous permet de produire des traductions de meilleure qualité</li>
+        </ul>
+
+        <h2>Les principales spécialisations</h2>
+        
+        <h3>Traduction technique</h3>
+        <p>
+          Manuels d'utilisation, documentation technique, notices de montage, spécifications industrielles. 
+          Cette spécialisation demande une bonne compréhension des concepts techniques et une rigueur absolue.
+        </p>
+
+        <h3>Traduction juridique</h3>
+        <p>
+          Contrats, actes notariés, documents judiciaires, réglementations. La traduction juridique exige 
+          une connaissance précise du droit dans les deux langues et une attention particulière aux termes 
+          juridiques spécifiques.
+        </p>
+
+        <h3>Traduction médicale</h3>
+        <p>
+          Dossiers médicaux, études cliniques, notices pharmaceutiques, articles scientifiques médicaux. 
+          Cette spécialisation nécessite une compréhension approfondie de la terminologie médicale.
+        </p>
+
+        <h3>Traduction marketing et communication</h3>
+        <p>
+          Sites web, publicités, brochures, contenus de réseaux sociaux. La traduction marketing demande 
+          de la créativité et une excellente compréhension des enjeux culturels et commerciaux.
+        </p>
+
+        <h3>Traduction financière</h3>
+        <p>
+          Rapports financiers, documents comptables, analyses de marché. Cette spécialisation exige une 
+          bonne compréhension des concepts financiers et économiques.
+        </p>
+
+        <h3>Traduction littéraire</h3>
+        <p>
+          Romans, essais, poésie. La traduction littéraire est un art qui demande une sensibilité particulière 
+          et une excellente maîtrise stylistique.
+        </p>
+
+        <h2>Comment choisir sa spécialisation ?</h2>
+        <p>
+          Pour identifier votre spécialisation, posez-vous ces questions :
+        </p>
+        <ul>
+          <li><strong>Quels sont vos domaines d'expertise actuels ?</strong> Avez-vous une formation ou une expérience 
+          dans un domaine particulier (ingénierie, droit, médecine, marketing) ?</li>
+          <li><strong>Qu'est-ce qui vous passionne ?</strong> Sur quels sujets aimez-vous lire, apprendre, vous documenter ?</li>
+          <li><strong>Quel est le marché ?</strong> Y a-t-il une demande pour cette spécialisation dans vos langues de travail ?</li>
+          <li><strong>Quelles sont vos compétences linguistiques ?</strong> Certaines spécialisations nécessitent 
+          une maîtrise très approfondie de la terminologie dans les deux langues.</li>
+        </ul>
+
+        <h2>Développer sa spécialisation</h2>
+        <p>
+          Une fois votre spécialisation choisie, il faut la développer :
+        </p>
+        <ul>
+          <li>Lire régulièrement dans votre domaine (articles, publications, documentation)</li>
+          <li>Suivre des formations spécialisées</li>
+          <li>Construire une base terminologique personnelle</li>
+          <li>Rejoindre des réseaux de traducteurs spécialisés</li>
+          <li>Acquérir de l'expérience en traduisant des textes dans votre domaine</li>
+        </ul>
+
+        <p>
+          Pour en savoir plus sur les compétences à développer, consultez notre page sur les 
+          {' '}<Link href="/se-former/competences-cles" className="link-internal">compétences clés</Link>. 
+          Une fois spécialisé, découvrez comment <Link href="/developper-son-activite" className="link-internal">développer votre activité</Link> 
+          {' '}et mettre en valeur votre expertise.
+        </p>
+      </div>
+    </div>
+  )
+}
+
+
+
+

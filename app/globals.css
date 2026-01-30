@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-900 antialiased;
+  }
+  
+  h1 {
+    @apply text-4xl font-bold text-gray-900 mb-6;
+  }
+  
+  h2 {
+    @apply text-3xl font-semibold text-gray-800 mt-8 mb-4;
+  }
+  
+  h3 {
+    @apply text-2xl font-semibold text-gray-800 mt-6 mb-3;
+  }
+  
+  p {
+    @apply text-gray-700 leading-relaxed mb-4;
+  }
+  
+  a {
+    @apply text-primary-600 hover:text-primary-700;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-4xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .link-internal {
+    @apply text-primary-600 hover:text-primary-700 font-medium;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow;
+  }
+
+  .hero-section {
+    @apply bg-gradient-to-b from-primary-100 via-primary-50 to-transparent pb-12 mb-12;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    padding-left: calc(50vw - 50%);
+    padding-right: calc(50vw - 50%);
+    padding-top: 3rem;
+  }
+
+  .btn, .btn:hover {
+    color: white !important;
+  }
+}
+
+
+
+
