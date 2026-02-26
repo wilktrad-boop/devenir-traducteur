@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Trouver ses premiers clients en traduction : agences et clients directs',
+  description: "Comment trouver vos premiers clients en traduction : agences de traduction, clients directs, réseaux professionnels. Stratégies pour développer votre portefeuille client.",
+}
 
 export default function TrouverClients() {
   return (

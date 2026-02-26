@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Organisation et gestion quotidienne du traducteur freelance',
+  description: "Gestion du temps, facturation, relation client, archivage : les aspects pratiques pour gérer efficacement votre activité de traduction au jour le jour.",
+}
 
 export default function OrganisationGestion() {
   return (
@@ -155,7 +161,7 @@ export default function OrganisationGestion() {
         <p>
           Une bonne organisation contribue directement à votre <Link href="/developper-son-activite/rentabilite" className="link-internal">rentabilité</Link> 
           {' '}en réduisant le temps non facturé et en améliorant votre productivité. Pour aller plus loin, 
-          découvrez comment <Link href="/developper-son-activite/fixer-ses-tarifs" className="link-internal">fixer vos tarifs</Link> 
+          découvrez comment <Link href="/tarif-traducteur" className="link-internal">fixer vos tarifs</Link> 
           {' '}et <Link href="/developper-son-activite/trouver-clients" className="link-internal">trouver des clients</Link>.
         </p>
       </div>

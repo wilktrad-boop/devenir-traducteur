@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Outils du traducteur : TAO, dictionnaires et gestion de projets',
+  description: "Les outils essentiels du traducteur moderne : logiciels TAO, dictionnaires spécialisés, outils de recherche, de traitement de texte et de contrôle qualité.",
+}
 
 export default function OutilsTraducteur() {
   return (

@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Comprendre la rentabilité de son activité de traduction',
+  description: "Calculer votre revenu réel, optimiser votre productivité et améliorer la rentabilité de votre activité de traduction freelance. Méthodes et indicateurs clés.",
+}
 
 export default function Rentabilite() {
   return (
@@ -69,7 +75,7 @@ export default function Rentabilite() {
         <p>
           Au fur et à mesure que vous gagnez en expérience et en spécialisation, n'hésitez pas 
           à augmenter vos tarifs. Pour en savoir plus, consultez notre page sur 
-          {' '}<Link href="/developper-son-activite/fixer-ses-tarifs" className="link-internal">fixer ses tarifs</Link>.
+          {' '}<Link href="/tarif-traducteur" className="link-internal">fixer ses tarifs</Link>.
         </p>
 
         <h3>Optimiser votre productivité</h3>

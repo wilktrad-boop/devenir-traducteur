@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Fixer ses tarifs de traduction : méthode et conseils',
+  description: "Comment fixer ses tarifs de traduction : tarif au mot, à l'heure, forfait. Méthode de calcul et facteurs à prendre en compte pour être rémunéré à sa juste valeur.",
+}
 
 export default function FixerSesTarifs() {
   return (

@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Découvrir le métier de traducteur : réalités et débouchés',
+  description: "Qu'est-ce qu'un traducteur professionnel ? Types de traduction, réalités du métier et débouchés. Guide pour comprendre ce que signifie être traducteur aujourd'hui.",
+}
 
 export default function DecouvrirLeMetier() {
   return (

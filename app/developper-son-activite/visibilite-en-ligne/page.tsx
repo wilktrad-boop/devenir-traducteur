@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Visibilité en ligne pour traducteur freelance : site, réseaux, SEO',
+  description: "Comment développer votre présence en ligne en tant que traducteur : profil professionnel, réseaux sociaux, site web et optimisation pour les moteurs de recherche.",
+}
 
 export default function VisibiliteEnLigne() {
   return (

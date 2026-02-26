@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nMigration vers Next.js 14 et ajout du contenu\n\n- Migration d''Astro vers Next.js 14 \\(App Router\\)\n- Ajout de TypeScript et Tailwind CSS\n- Structure complète du site \\(app/, components/, lib/\\)\n- 13 pages de contenu créées \\(8 dans \"Développer son activité\", 3 dans \"Se former\", 2 pages hub\\)\n- Navigation et footer\n- Maillage interne et SEO \\(schema JSON-LD FAQ\\)\n- Documentation \\(README, RECAPITULATIF, TROUBLESHOOTING\\)\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git remote add:*)",
+      "Bash(git push:*)",
+      "Bash(nslookup:*)"
     ]
   }
 }

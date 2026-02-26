@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: "Développer son activité de traduction : guide complet",
+  description: "Guide complet pour développer votre activité de traducteur freelance : tarifs, devis, trouver des clients, visibilité en ligne et gestion quotidienne.",
+}
 
 export default function DevelopperSonActivite() {
   return (
@@ -39,16 +45,6 @@ export default function DevelopperSonActivite() {
           </h2>
           <p className="text-gray-700">
             Apprenez à rédiger un devis de traduction professionnel avec les clauses essentielles. Modèles et exemples pour traducteurs freelances.
-          </p>
-        </Link>
-
-        <Link href="/developper-son-activite/fixer-ses-tarifs" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
-            Fixer ses tarifs
-          </h2>
-          <p className="text-gray-700">
-            Tarif au mot, à l'heure, forfait : comment déterminer vos tarifs de traduction 
-            pour être rémunéré à votre juste valeur tout en restant compétitif.
           </p>
         </Link>
 

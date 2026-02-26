@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Formations pour devenir traducteur : université, écoles, auto-formation',
+  description: 'Université, écoles spécialisées, auto-formation : les différentes voies pour acquérir les compétences nécessaires au métier de traducteur.',
+}
 
 export default function FormationsPossibles() {
   return (

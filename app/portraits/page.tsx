@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Portraits de traducteurs professionnels',
+  description: 'Découvrez les parcours de traductrices et traducteurs professionnels. Conseils, expériences et astuces pour réussir dans le métier de la traduction.',
+}
 
 export default function Portraits() {
   return (

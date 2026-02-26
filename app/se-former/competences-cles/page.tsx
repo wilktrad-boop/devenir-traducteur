@@ -1,4 +1,10 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = {
+  title: 'Compétences clés du traducteur professionnel',
+  description: 'Les compétences fondamentales à développer pour exercer le métier de traducteur : maîtrise linguistique, rédaction, recherche, rigueur et compétences techniques.',
+}
 
 export default function CompetencesCles() {
   return (
