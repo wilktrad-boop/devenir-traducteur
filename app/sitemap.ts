@@ -1,14 +1,27 @@
 import { MetadataRoute } from 'next'
+import { getAllPosts } from '@/lib/blog'
 
 const baseUrl = 'https://devenir-traducteur.fr'
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const blogPosts = getAllPosts().map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: new Date(post.date),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
   return [
     { url: `${baseUrl}/`, lastModified: new Date(), changeFrequency: 'weekly', priority: 1.0 },
 
     // Hubs
     { url: `${baseUrl}/se-former`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
     { url: `${baseUrl}/developper-son-activite`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
+
+    // Blog
+    { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
+    ...blogPosts,
+
     // Se former — sous-pages
     { url: `${baseUrl}/se-former/decouvrir-le-metier`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/se-former/formations-possibles`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
@@ -37,6 +50,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/scammer-traduction`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/calcul-echeance-facture`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/cfe-traducteur-freelance`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-
   ]
 }

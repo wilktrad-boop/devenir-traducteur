@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Visibilité en ligne pour traducteur freelance : site, réseaux, SEO',
@@ -10,21 +11,17 @@ export default function VisibiliteEnLigne() {
   return (
     <div className="container-custom py-12">
       <div className="hero-section">
-        <div className="mb-8">
-          <nav className="text-sm text-gray-600 mb-4">
-            <Link href="/" className="hover:text-primary-600">Accueil</Link>
-            <span className="mx-2">/</span>
-            <Link href="/developper-son-activite" className="hover:text-primary-600">Développer son activité</Link>
-            <span className="mx-2">/</span>
-            <span className="text-gray-900">Visibilité en ligne</span>
-          </nav>
-        </div>
+        <Breadcrumb items={[
+          { label: 'Accueil', href: '/' },
+          { label: 'Développer son activité', href: '/developper-son-activite' },
+          { label: 'Visibilité en ligne' },
+        ]} />
 
-        <h1 className="text-4xl font-bold text-gray-900 mb-6">
+        <h1 className="text-4xl font-display font-bold text-stone-900 mb-6">
           Développer sa visibilité en ligne
         </h1>
 
-        <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+        <p className="text-xl text-stone-700 mb-8 leading-relaxed">
           Dans un monde où la recherche de traducteurs se fait majoritairement en ligne, développer
           votre visibilité sur internet est essentiel pour attirer de nouveaux clients. Voici les
           éléments clés pour construire une présence professionnelle efficace.

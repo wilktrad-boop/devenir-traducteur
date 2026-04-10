@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
@@ -40,21 +41,17 @@ export default function CalculEcheanceFacture() {
       <FAQSchemaScript faqItems={faqItems} />
       <div className="container-custom py-12">
         <div className="hero-section">
-          <div className="mb-8">
-            <nav className="text-sm text-gray-600 mb-4">
-              <Link href="/" className="hover:text-primary-600">Accueil</Link>
-              <span className="mx-2">/</span>
-              <Link href="/developper-son-activite" className="hover:text-primary-600">Développer son activité</Link>
-              <span className="mx-2">/</span>
-              <span className="text-gray-900">Calcul échéance facture</span>
-            </nav>
-          </div>
+          <Breadcrumb items={[
+            { label: 'Accueil', href: '/' },
+            { label: 'Développer son activité', href: '/developper-son-activite' },
+            { label: 'Calcul échéance facture' },
+          ]} />
 
-          <h1 className="text-4xl font-bold text-gray-900 mb-6">
+          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
             Calcul échéance facture : comprendre les délais de paiement
           </h1>
 
-          <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+          <p className="text-xl text-stone-700 mb-8 leading-relaxed">
             Calculer correctement les dates d'échéance de vos factures est essentiel pour gérer votre trésorerie et éviter les malentendus avec vos clients. Les formules "30 jours fin de mois", "45 jours", etc. peuvent être source de confusion. Ce guide vous explique comment les calculer précisément.
           </p>
         </div>
@@ -102,7 +99,7 @@ export default function CalculEcheanceFacture() {
           <h2>Méthode de calcul : exemples concrets</h2>
           
           <h3>Calcul "30 jours"</h3>
-          <div className="bg-gray-50 p-6 rounded-lg border border-gray-200 my-6">
+          <div className="bg-stone-50 p-6 rounded-lg border border-stone-200 my-6">
             <p className="mb-2"><strong>Formule :</strong> Date de facturation + 30 jours calendaires</p>
             <p className="mb-2"><strong>Exemple 1 :</strong> Facture du 15 janvier 2024</p>
             <p className="mb-2">15 janvier + 30 jours = 14 février 2024</p>
@@ -111,7 +108,7 @@ export default function CalculEcheanceFacture() {
           </div>
 
           <h3>Calcul "30 jours fin de mois"</h3>
-          <div className="bg-gray-50 p-6 rounded-lg border border-gray-200 my-6">
+          <div className="bg-stone-50 p-6 rounded-lg border border-stone-200 my-6">
             <p className="mb-2"><strong>Formule :</strong> Dernier jour du mois suivant + 30 jours</p>
             <p className="mb-2"><strong>Exemple 1 :</strong> Facture du 15 janvier 2024</p>
             <p className="mb-2">Dernier jour de février (29 février) + 30 jours = 30 mars 2024</p>
@@ -121,14 +118,14 @@ export default function CalculEcheanceFacture() {
           </div>
 
           <h3>Calcul "45 jours fin de mois"</h3>
-          <div className="bg-gray-50 p-6 rounded-lg border border-gray-200 my-6">
+          <div className="bg-stone-50 p-6 rounded-lg border border-stone-200 my-6">
             <p className="mb-2"><strong>Formule :</strong> Dernier jour du mois suivant + 45 jours</p>
             <p className="mb-2"><strong>Exemple :</strong> Facture du 10 janvier 2024</p>
             <p>Dernier jour de février (29 février) + 45 jours = 15 avril 2024</p>
           </div>
 
           <h3>Calcul "30 jours fin de mois le 15"</h3>
-          <div className="bg-gray-50 p-6 rounded-lg border border-gray-200 my-6">
+          <div className="bg-stone-50 p-6 rounded-lg border border-stone-200 my-6">
             <p className="mb-2"><strong>Règle :</strong> Si facture avant le 15 → dernier jour du mois suivant. Si après le 15 → dernier jour du mois d'après.</p>
             <p className="mb-2"><strong>Exemple 1 :</strong> Facture du 10 janvier (avant le 15)</p>
             <p className="mb-2">→ Échéance : 29 février 2024 (dernier jour de février)</p>
@@ -138,39 +135,39 @@ export default function CalculEcheanceFacture() {
 
           <h2>Tableau récapitulatif des délais courants</h2>
           <div className="overflow-x-auto my-6">
-            <table className="min-w-full border border-gray-300">
-              <thead className="bg-gray-100">
+            <table className="min-w-full border border-stone-300">
+              <thead className="bg-stone-100">
                 <tr>
-                  <th className="border border-gray-300 px-4 py-2 text-left">Délai</th>
-                  <th className="border border-gray-300 px-4 py-2 text-left">Signification</th>
-                  <th className="border border-gray-300 px-4 py-2 text-left">Exemple (facture du 15 jan)</th>
+                  <th className="border border-stone-300 px-4 py-2 text-left">Délai</th>
+                  <th className="border border-stone-300 px-4 py-2 text-left">Signification</th>
+                  <th className="border border-stone-300 px-4 py-2 text-left">Exemple (facture du 15 jan)</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td className="border border-gray-300 px-4 py-2">15 jours</td>
-                  <td className="border border-gray-300 px-4 py-2">15 jours calendaires après facturation</td>
-                  <td className="border border-gray-300 px-4 py-2">30 janvier</td>
+                  <td className="border border-stone-300 px-4 py-2">15 jours</td>
+                  <td className="border border-stone-300 px-4 py-2">15 jours calendaires après facturation</td>
+                  <td className="border border-stone-300 px-4 py-2">30 janvier</td>
                 </tr>
                 <tr>
-                  <td className="border border-gray-300 px-4 py-2">30 jours</td>
-                  <td className="border border-gray-300 px-4 py-2">30 jours calendaires après facturation</td>
-                  <td className="border border-gray-300 px-4 py-2">14 février</td>
+                  <td className="border border-stone-300 px-4 py-2">30 jours</td>
+                  <td className="border border-stone-300 px-4 py-2">30 jours calendaires après facturation</td>
+                  <td className="border border-stone-300 px-4 py-2">14 février</td>
                 </tr>
                 <tr>
-                  <td className="border border-gray-300 px-4 py-2">30 jours fin de mois</td>
-                  <td className="border border-gray-300 px-4 py-2">Dernier jour du mois suivant + 30 jours</td>
-                  <td className="border border-gray-300 px-4 py-2">30 mars</td>
+                  <td className="border border-stone-300 px-4 py-2">30 jours fin de mois</td>
+                  <td className="border border-stone-300 px-4 py-2">Dernier jour du mois suivant + 30 jours</td>
+                  <td className="border border-stone-300 px-4 py-2">30 mars</td>
                 </tr>
                 <tr>
-                  <td className="border border-gray-300 px-4 py-2">45 jours fin de mois</td>
-                  <td className="border border-gray-300 px-4 py-2">Dernier jour du mois suivant + 45 jours</td>
-                  <td className="border border-gray-300 px-4 py-2">15 avril</td>
+                  <td className="border border-stone-300 px-4 py-2">45 jours fin de mois</td>
+                  <td className="border border-stone-300 px-4 py-2">Dernier jour du mois suivant + 45 jours</td>
+                  <td className="border border-stone-300 px-4 py-2">15 avril</td>
                 </tr>
                 <tr>
-                  <td className="border border-gray-300 px-4 py-2">60 jours fin de mois</td>
-                  <td className="border border-gray-300 px-4 py-2">Dernier jour du mois suivant + 60 jours</td>
-                  <td className="border border-gray-300 px-4 py-2">30 avril</td>
+                  <td className="border border-stone-300 px-4 py-2">60 jours fin de mois</td>
+                  <td className="border border-stone-300 px-4 py-2">Dernier jour du mois suivant + 60 jours</td>
+                  <td className="border border-stone-300 px-4 py-2">30 avril</td>
                 </tr>
               </tbody>
             </table>
@@ -244,12 +241,12 @@ export default function CalculEcheanceFacture() {
           <h2>FAQ</h2>
           {faqItems.map((item, index) => (
             <div key={index} className="mb-6">
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.question}</h3>
-              <p className="text-gray-700">{item.answer}</p>
+              <h3 className="text-lg font-semibold text-stone-900 mb-2">{item.question}</h3>
+              <p className="text-stone-700">{item.answer}</p>
             </div>
           ))}
 
-          <div className="mt-12 pt-8 border-t border-gray-200">
+          <div className="mt-12 pt-8 border-t border-stone-200">
             <h2>Pour aller plus loin</h2>
             <p>
               Pour gérer efficacement votre activité, consultez nos guides sur{' '}

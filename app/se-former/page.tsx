@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
+import CalloutBox from '@/components/CalloutBox'
 
 export const metadata: Metadata = {
   title: 'Se former au métier de traducteur : parcours et formations',
@@ -11,18 +13,17 @@ export default function SeFormer() {
     <div className="container-custom py-12">
       <div className="hero-section">
         <div className="mb-8">
-          <nav className="text-sm text-gray-600 mb-4">
-            <Link href="/" className="hover:text-primary-600">Accueil</Link>
-            <span className="mx-2">/</span>
-            <span className="text-gray-900">Se former</span>
-          </nav>
+          <Breadcrumb items={[
+            { label: 'Accueil', href: '/' },
+            { label: 'Se former' },
+          ]} />
         </div>
 
-        <h1 className="text-4xl font-bold text-gray-900 mb-6">
+        <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
           Se former au métier de traducteur
         </h1>
 
-        <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+        <p className="text-xl text-stone-600 mb-8 leading-relaxed">
           Que vous soyez en reconversion ou que vous envisagiez une carrière dans la traduction,
           cette section vous guide à travers toutes les étapes de la formation. Découvrez les
           parcours possibles, les compétences à acquérir et les outils essentiels du métier.
@@ -31,95 +32,89 @@ export default function SeFormer() {
 
       <div className="grid md:grid-cols-2 gap-6 mb-12">
         <Link href="/formation-traduction-en-ligne" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
             Formation traduction en ligne
           </h2>
-          <p className="text-gray-700">
+          <p className="text-stone-600">
             Découvrez les meilleures formations en traduction en ligne. Conseils pour choisir votre parcours, comparer les offres et se former à distance.
           </p>
         </Link>
 
         <Link href="/formation-traducteur-cned" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
             Formation traducteur CNED
           </h2>
-          <p className="text-gray-700">
+          <p className="text-stone-600">
             Analyse de la formation traducteur du CNED : contenu, tarifs, avis. Alternatives pour se former à la traduction à distance ou sans diplôme.
           </p>
         </Link>
 
         <Link href="/traduire-conditions-generales-de-vente" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
             Traduire des conditions générales de vente
           </h2>
-          <p className="text-gray-700">
+          <p className="text-stone-600">
             Guide complet pour traduire des CGV (conditions générales de vente). Processus, risques, cohérence terminologique et spécialisation en traduction juridique.
           </p>
         </Link>
 
         <Link href="/se-former/decouvrir-le-metier" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
             Découvrir le métier de traducteur
           </h2>
-          <p className="text-gray-700">
-            Qu'est-ce qu'un traducteur professionnel ? Quelles sont les réalités du métier, 
+          <p className="text-stone-600">
+            Qu&apos;est-ce qu&apos;un traducteur professionnel ? Quelles sont les réalités du métier,
             les différents types de traduction et les débouchés possibles.
           </p>
         </Link>
 
         <Link href="/se-former/formations-possibles" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
             Formations possibles
           </h2>
-          <p className="text-gray-700">
-            Université, écoles spécialisées, auto-formation : explorez les différentes 
+          <p className="text-stone-600">
+            Université, écoles spécialisées, auto-formation : explorez les différentes
             voies pour acquérir les compétences nécessaires à la traduction professionnelle.
           </p>
         </Link>
 
         <Link href="/se-former/choisir-specialisation" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
             Choisir sa spécialisation
           </h2>
-          <p className="text-gray-700">
-            Traduction technique, juridique, médicale, littéraire... Comment identifier 
+          <p className="text-stone-600">
+            Traduction technique, juridique, médicale, littéraire... Comment identifier
             votre domaine de prédilection et développer votre expertise.
           </p>
         </Link>
 
         <Link href="/se-former/competences-cles" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
             Compétences clés
           </h2>
-          <p className="text-gray-700">
-            Maîtrise des langues, rédaction, culture professionnelle : découvrez les 
+          <p className="text-stone-600">
+            Maîtrise des langues, rédaction, culture professionnelle : découvrez les
             compétences fondamentales à développer pour exceller dans le métier.
           </p>
         </Link>
 
         <Link href="/se-former/outils-traducteur" className="card group">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
             Outils du traducteur
           </h2>
-          <p className="text-gray-700">
-            Outils de traduction assistée par ordinateur (TAO), gestion de projets, 
-            organisation : l'équipement essentiel pour travailler efficacement.
+          <p className="text-stone-600">
+            Outils de traduction assistée par ordinateur (TAO), gestion de projets,
+            organisation : l&apos;équipement essentiel pour travailler efficacement.
           </p>
         </Link>
       </div>
 
-      <div className="bg-primary-50 rounded-lg p-6 border-l-4 border-primary-500">
-        <h2 className="text-xl font-semibold text-gray-900 mb-3">
-          Envie d'aller plus loin ?
-        </h2>
-        <p className="text-gray-700 mb-4">
+      <CalloutBox title="Envie d'aller plus loin ?">
+        <p className="mb-0">
           Une fois formé, découvrez comment <Link href="/developper-son-activite" className="link-internal">développer votre activité</Link>
           {' '}et transformer votre passion en métier viable.
         </p>
-      </div>
+      </CalloutBox>
     </div>
   )
 }
-
-
-

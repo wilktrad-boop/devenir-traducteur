@@ -1,7 +1,11 @@
 import type { Metadata } from 'next'
+import { Inter, Source_Serif_4 } from 'next/font/google'
 import './globals.css'
 import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+const sourceSerif = Source_Serif_4({ subsets: ['latin'], variable: '--font-display' })
 
 export const metadata: Metadata = {
   title: 'Devenir Traducteur - Guide complet pour se former et développer son activité',
@@ -15,7 +19,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
-      <body className="min-h-screen flex flex-col">
+      <body className={`${inter.variable} ${sourceSerif.variable} min-h-screen flex flex-col font-sans bg-stone-50`}>
         <Navigation />
         <main className="flex-grow">
           {children}
@@ -25,7 +29,3 @@ export default function RootLayout({
     </html>
   )
 }
-
-
-
-

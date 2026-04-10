@@ -4,27 +4,27 @@
 
 @layer base {
   body {
-    @apply text-gray-900 antialiased;
+    @apply text-stone-800 antialiased;
   }
-  
+
   h1 {
-    @apply text-4xl font-bold text-gray-900 mb-6;
+    @apply text-4xl font-bold text-stone-900 mb-6 font-display;
   }
-  
+
   h2 {
-    @apply text-3xl font-semibold text-gray-800 mt-8 mb-4;
+    @apply text-3xl font-semibold text-stone-800 mt-10 mb-5 font-display;
   }
-  
+
   h3 {
-    @apply text-2xl font-semibold text-gray-800 mt-6 mb-3;
+    @apply text-2xl font-semibold text-stone-800 mt-8 mb-4 font-display;
   }
-  
+
   p {
-    @apply text-gray-700 leading-relaxed mb-4;
+    @apply text-stone-700 leading-7 mb-4;
   }
-  
+
   a {
-    @apply text-primary-600 hover:text-primary-700;
+    @apply text-secondary-600 hover:text-secondary-700 transition-colors;
   }
 }
 
@@ -32,17 +32,17 @@
   .container-custom {
     @apply max-w-4xl mx-auto px-4 sm:px-6 lg:px-8;
   }
-  
+
   .link-internal {
-    @apply text-primary-600 hover:text-primary-700 font-medium;
+    @apply text-secondary-600 hover:text-secondary-700 font-medium underline decoration-secondary-300 hover:decoration-secondary-500 underline-offset-2;
   }
-  
+
   .card {
-    @apply bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow;
+    @apply bg-white rounded-2xl shadow-sm border border-stone-100 p-6 hover:shadow-md hover:border-primary-200 transition-all duration-200;
   }
 
   .hero-section {
-    @apply bg-gradient-to-b from-primary-100 via-primary-50 to-transparent pb-12 mb-12;
+    @apply bg-gradient-to-b from-primary-50 via-white to-transparent pb-12 mb-12;
     width: 100vw;
     margin-left: calc(-50vw + 50%);
     padding-left: calc(50vw - 50%);
@@ -50,11 +50,7 @@
     padding-top: 3rem;
   }
 
-  .btn, .btn:hover {
-    color: white !important;
+  .btn {
+    @apply inline-block px-6 py-3 bg-primary-500 text-white font-semibold rounded-xl hover:bg-primary-600 transition-colors shadow-sm hover:shadow-md;
   }
 }
-
-
-
-

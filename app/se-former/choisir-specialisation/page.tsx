@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Choisir sa spécialisation en traduction : technique, juridique, médicale',
@@ -10,21 +11,17 @@ export default function ChoisirSpecialisation() {
   return (
     <div className="container-custom py-12">
       <div className="hero-section">
-        <div className="mb-8">
-          <nav className="text-sm text-gray-600 mb-4">
-            <Link href="/" className="hover:text-primary-600">Accueil</Link>
-            <span className="mx-2">/</span>
-            <Link href="/se-former" className="hover:text-primary-600">Se former</Link>
-            <span className="mx-2">/</span>
-            <span className="text-gray-900">Choisir sa spécialisation</span>
-          </nav>
-        </div>
+        <Breadcrumb items={[
+          { label: 'Accueil', href: '/' },
+          { label: 'Se former', href: '/se-former' },
+          { label: 'Choisir sa spécialisation' },
+        ]} />
 
-        <h1 className="text-4xl font-bold text-gray-900 mb-6">
+        <h1 className="text-4xl font-display font-bold text-stone-900 mb-6">
           Choisir sa spécialisation en traduction
         </h1>
 
-        <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+        <p className="text-xl text-stone-700 mb-8 leading-relaxed">
           La spécialisation est un élément clé de la réussite en traduction. Elle permet de se différencier,
           d'augmenter sa valeur sur le marché et de travailler sur des projets qui vous passionnent.
           Voici comment identifier et développer votre domaine de prédilection.

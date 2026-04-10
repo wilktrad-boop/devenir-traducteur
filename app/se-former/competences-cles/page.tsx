@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Compétences clés du traducteur professionnel',
@@ -10,21 +11,17 @@ export default function CompetencesCles() {
   return (
     <div className="container-custom py-12">
       <div className="hero-section">
-        <div className="mb-8">
-          <nav className="text-sm text-gray-600 mb-4">
-            <Link href="/" className="hover:text-primary-600">Accueil</Link>
-            <span className="mx-2">/</span>
-            <Link href="/se-former" className="hover:text-primary-600">Se former</Link>
-            <span className="mx-2">/</span>
-            <span className="text-gray-900">Compétences clés</span>
-          </nav>
-        </div>
+        <Breadcrumb items={[
+          { label: 'Accueil', href: '/' },
+          { label: 'Se former', href: '/se-former' },
+          { label: 'Compétences clés' },
+        ]} />
 
-        <h1 className="text-4xl font-bold text-gray-900 mb-6">
+        <h1 className="text-4xl font-display font-bold text-stone-900 mb-6">
           Compétences clés du traducteur
         </h1>
 
-        <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+        <p className="text-xl text-stone-700 mb-8 leading-relaxed">
           Le métier de traducteur exige un ensemble de compétences variées, allant de la maîtrise
           linguistique à la gestion de projet. Voici les compétences fondamentales à développer
           pour exceller dans cette profession.

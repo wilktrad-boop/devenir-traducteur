@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
@@ -40,21 +41,17 @@ export default function CFETraducteurFreelance() {
       <FAQSchemaScript faqItems={faqItems} />
       <div className="container-custom py-12">
         <div className="hero-section">
-          <div className="mb-8">
-            <nav className="text-sm text-gray-600 mb-4">
-              <Link href="/" className="hover:text-primary-600">Accueil</Link>
-              <span className="mx-2">/</span>
-              <Link href="/developper-son-activite" className="hover:text-primary-600">Développer son activité</Link>
-              <span className="mx-2">/</span>
-              <span className="text-gray-900">CFE traducteur freelance</span>
-            </nav>
-          </div>
+          <Breadcrumb items={[
+            { label: 'Accueil', href: '/' },
+            { label: 'Développer son activité', href: '/developper-son-activite' },
+            { label: 'CFE traducteur freelance' },
+          ]} />
 
-          <h1 className="text-4xl font-bold text-gray-900 mb-6">
+          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
             CFE traducteur freelance : comprendre et calculer la cotisation foncière
           </h1>
 
-          <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+          <p className="text-xl text-stone-700 mb-8 leading-relaxed">
             La CFE (Cotisation Foncière des Entreprises) est une taxe due par les entreprises, y compris les traducteurs freelances. Comprendre son fonctionnement, son calcul et ses exonérations vous permet d'anticiper cette charge et de mieux gérer votre trésorerie. Ce guide vous explique tout ce qu'il faut savoir sur la CFE.
           </p>
         </div>
@@ -263,12 +260,12 @@ export default function CFETraducteurFreelance() {
           <h2>FAQ</h2>
           {faqItems.map((item, index) => (
             <div key={index} className="mb-6">
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.question}</h3>
-              <p className="text-gray-700">{item.answer}</p>
+              <h3 className="text-lg font-semibold text-stone-900 mb-2">{item.question}</h3>
+              <p className="text-stone-700">{item.answer}</p>
             </div>
           ))}
 
-          <div className="mt-12 pt-8 border-t border-gray-200">
+          <div className="mt-12 pt-8 border-t border-stone-200">
             <h2>Pour aller plus loin</h2>
             <p>
               Pour mieux gérer votre activité, consultez nos guides sur{' '}

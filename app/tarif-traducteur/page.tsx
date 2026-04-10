@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
@@ -40,21 +41,17 @@ export default function TarifTraducteur() {
       <FAQSchemaScript faqItems={faqItems} />
       <div className="container-custom py-12">
         <div className="hero-section">
-          <div className="mb-8">
-            <nav className="text-sm text-gray-600 mb-4">
-              <Link href="/" className="hover:text-primary-600">Accueil</Link>
-              <span className="mx-2">/</span>
-              <Link href="/developper-son-activite" className="hover:text-primary-600">Développer son activité</Link>
-              <span className="mx-2">/</span>
-              <span className="text-gray-900">Tarif traducteur</span>
-            </nav>
-          </div>
+          <Breadcrumb items={[
+            { label: 'Accueil', href: '/' },
+            { label: 'Développer son activité', href: '/developper-son-activite' },
+            { label: 'Tarif traducteur' },
+          ]} />
 
-          <h1 className="text-4xl font-bold text-gray-900 mb-6">
+          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
             Tarif traducteur : comment fixer ses tarifs de traduction
           </h1>
 
-          <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+          <p className="text-xl text-stone-700 mb-8 leading-relaxed">
             Fixer ses tarifs est l'un des défis majeurs pour un traducteur indépendant. Trouver le juste équilibre entre compétitivité et rémunération à votre juste valeur nécessite une approche méthodique. Ce guide vous accompagne dans la détermination de vos tarifs de traduction.
           </p>
         </div>
@@ -208,12 +205,12 @@ export default function TarifTraducteur() {
           <h2>FAQ</h2>
           {faqItems.map((item, index) => (
             <div key={index} className="mb-6">
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.question}</h3>
-              <p className="text-gray-700">{item.answer}</p>
+              <h3 className="text-lg font-semibold text-stone-900 mb-2">{item.question}</h3>
+              <p className="text-stone-700">{item.answer}</p>
             </div>
           ))}
 
-          <div className="mt-12 pt-8 border-t border-gray-200">
+          <div className="mt-12 pt-8 border-t border-stone-200">
             <h2>Pour aller plus loin</h2>
             <p>
               Pour approfondir ces sujets, consultez nos guides sur la{' '}

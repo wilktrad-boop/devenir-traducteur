@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Fixer ses tarifs de traduction : méthode et conseils',
@@ -10,21 +11,17 @@ export default function FixerSesTarifs() {
   return (
     <div className="container-custom py-12">
       <div className="hero-section">
-        <div className="mb-8">
-          <nav className="text-sm text-gray-600 mb-4">
-            <Link href="/" className="hover:text-primary-600">Accueil</Link>
-            <span className="mx-2">/</span>
-            <Link href="/developper-son-activite" className="hover:text-primary-600">Développer son activité</Link>
-            <span className="mx-2">/</span>
-            <span className="text-gray-900">Fixer ses tarifs</span>
-          </nav>
-        </div>
+        <Breadcrumb items={[
+          { label: 'Accueil', href: '/' },
+          { label: 'Développer son activité', href: '/developper-son-activite' },
+          { label: 'Fixer ses tarifs' },
+        ]} />
 
-        <h1 className="text-4xl font-bold text-gray-900 mb-6">
+        <h1 className="text-4xl font-display font-bold text-stone-900 mb-6">
           Fixer ses tarifs de traduction
         </h1>
 
-        <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+        <p className="text-xl text-stone-700 mb-8 leading-relaxed">
           Fixer ses tarifs est l'un des défis majeurs pour un traducteur indépendant. Il faut
           trouver le juste équilibre entre être compétitif sur le marché et être rémunéré à sa
           juste valeur. Voici les éléments à prendre en compte.

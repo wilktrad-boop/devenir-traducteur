@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Formations pour devenir traducteur : université, écoles, auto-formation',
@@ -10,21 +11,17 @@ export default function FormationsPossibles() {
   return (
     <div className="container-custom py-12">
       <div className="hero-section">
-        <div className="mb-8">
-          <nav className="text-sm text-gray-600 mb-4">
-            <Link href="/" className="hover:text-primary-600">Accueil</Link>
-            <span className="mx-2">/</span>
-            <Link href="/se-former" className="hover:text-primary-600">Se former</Link>
-            <span className="mx-2">/</span>
-            <span className="text-gray-900">Formations possibles</span>
-          </nav>
-        </div>
+        <Breadcrumb items={[
+          { label: 'Accueil', href: '/' },
+          { label: 'Se former', href: '/se-former' },
+          { label: 'Formations possibles' },
+        ]} />
 
-        <h1 className="text-4xl font-bold text-gray-900 mb-6">
+        <h1 className="text-4xl font-display font-bold text-stone-900 mb-6">
           Formations possibles pour devenir traducteur
         </h1>
 
-        <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+        <p className="text-xl text-stone-700 mb-8 leading-relaxed">
           Il existe plusieurs voies pour acquérir les compétences nécessaires au métier de traducteur.
           Chaque parcours a ses avantages et convient à différents profils. Voici les principales
           options qui s'offrent à vous.

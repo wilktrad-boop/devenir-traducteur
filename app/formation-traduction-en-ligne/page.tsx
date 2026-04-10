@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
@@ -40,21 +41,17 @@ export default function FormationTraductionEnLigne() {
       <FAQSchemaScript faqItems={faqItems} />
       <div className="container-custom py-12">
         <div className="hero-section">
-          <div className="mb-8">
-            <nav className="text-sm text-gray-600 mb-4">
-              <Link href="/" className="hover:text-primary-600">Accueil</Link>
-              <span className="mx-2">/</span>
-              <Link href="/se-former" className="hover:text-primary-600">Se former</Link>
-              <span className="mx-2">/</span>
-              <span className="text-gray-900">Formation traduction en ligne</span>
-            </nav>
-          </div>
+          <Breadcrumb items={[
+            { label: 'Accueil', href: '/' },
+            { label: 'Se former', href: '/se-former' },
+            { label: 'Formation traduction en ligne' },
+          ]} />
 
-          <h1 className="text-4xl font-bold text-gray-900 mb-6">
+          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
             Formation traduction en ligne : guide pour choisir votre parcours
           </h1>
 
-          <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+          <p className="text-xl text-stone-700 mb-8 leading-relaxed">
             Se former à la traduction en ligne offre flexibilité et accessibilité. De nombreuses options s'offrent à vous : formations universitaires à distance, formations privées certifiantes, MOOCs, ou formations courtes spécialisées. Ce guide vous aide à choisir le parcours qui correspond à vos besoins et objectifs.
           </p>
         </div>
@@ -239,12 +236,12 @@ export default function FormationTraductionEnLigne() {
           <h2>FAQ</h2>
           {faqItems.map((item, index) => (
             <div key={index} className="mb-6">
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.question}</h3>
-              <p className="text-gray-700">{item.answer}</p>
+              <h3 className="text-lg font-semibold text-stone-900 mb-2">{item.question}</h3>
+              <p className="text-stone-700">{item.answer}</p>
             </div>
           ))}
 
-          <div className="mt-12 pt-8 border-t border-gray-200">
+          <div className="mt-12 pt-8 border-t border-stone-200">
             <h2>Pour aller plus loin</h2>
             <p>
               Pour approfondir votre formation, consultez nos guides sur{' '}

@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Breadcrumb from '@/components/Breadcrumb'
+import CalloutBox from '@/components/CalloutBox'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
@@ -40,21 +42,17 @@ export default function TemoignageClients() {
       <FAQSchemaScript faqItems={faqItems} />
       <div className="container-custom py-12">
         <div className="hero-section">
-          <div className="mb-8">
-            <nav className="text-sm text-gray-600 mb-4">
-              <Link href="/" className="hover:text-primary-600">Accueil</Link>
-              <span className="mx-2">/</span>
-              <Link href="/developper-son-activite" className="hover:text-primary-600">Développer son activité</Link>
-              <span className="mx-2">/</span>
-              <span className="text-gray-900">Témoignage clients</span>
-            </nav>
-          </div>
+          <Breadcrumb items={[
+            { label: 'Accueil', href: '/' },
+            { label: 'Développer son activité', href: '/developper-son-activite' },
+            { label: 'Témoignage clients' },
+          ]} />
 
-          <h1 className="text-4xl font-bold text-gray-900 mb-6">
+          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
             Témoignage clients : comment obtenir des avis pour votre activité
           </h1>
 
-          <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+          <p className="text-xl text-stone-700 mb-8 leading-relaxed">
             Les témoignages clients sont une preuve sociale puissante qui renforce votre crédibilité et aide les prospects à vous faire confiance. Obtenir des avis positifs nécessite une approche méthodique et respectueuse. Ce guide vous accompagne dans la collecte de témoignages efficaces.
           </p>
         </div>
@@ -108,7 +106,7 @@ export default function TemoignageClients() {
           <h2>Exemples de demandes de témoignage</h2>
           
           <h3>Exemple 1 : Email formel</h3>
-          <div className="bg-gray-50 p-6 rounded-lg border border-gray-200 my-6">
+          <div className="bg-stone-50 p-6 rounded-lg border border-stone-200 my-6">
             <p className="mb-2"><strong>Objet :</strong> Demande de témoignage - Projet [Nom du projet]</p>
             <p className="mb-2">Bonjour [Nom],</p>
             <p className="mb-2">
@@ -125,7 +123,7 @@ export default function TemoignageClients() {
           </div>
 
           <h3>Exemple 2 : Message plus décontracté</h3>
-          <div className="bg-gray-50 p-6 rounded-lg border border-gray-200 my-6">
+          <div className="bg-stone-50 p-6 rounded-lg border border-stone-200 my-6">
             <p className="mb-2">Bonjour [Nom],</p>
             <p className="mb-2">
               J'espère que vous êtes satisfait(e) de la traduction. Si vous avez un moment, j'aimerais beaucoup avoir votre retour sous forme de témoignage pour mon site web.
@@ -180,12 +178,12 @@ export default function TemoignageClients() {
           </ul>
 
           <h2>Exemple de témoignage client</h2>
-          <div className="bg-primary-50 p-6 rounded-lg border-l-4 border-primary-500 my-6">
-            <p className="italic text-gray-700 mb-4">
+          <CalloutBox title="Exemple de témoignage">
+            <p className="italic text-stone-700 mb-4">
               "J'ai fait appel à [Nom] pour la traduction de notre documentation technique. Le travail a été livré dans les délais, la qualité est excellente et la terminologie technique parfaitement maîtrisée. La communication était fluide et réactive. Je recommande sans hésitation ses services."
             </p>
-            <p className="font-semibold">— [Nom du client], [Fonction], [Entreprise]</p>
-          </div>
+            <p className="font-semibold mb-0">— [Nom du client], [Fonction], [Entreprise]</p>
+          </CalloutBox>
 
           <h2>Erreurs fréquentes à éviter</h2>
           <ul>
@@ -225,12 +223,12 @@ export default function TemoignageClients() {
           <h2>FAQ</h2>
           {faqItems.map((item, index) => (
             <div key={index} className="mb-6">
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.question}</h3>
-              <p className="text-gray-700">{item.answer}</p>
+              <h3 className="text-lg font-semibold text-stone-900 mb-2">{item.question}</h3>
+              <p className="text-stone-700">{item.answer}</p>
             </div>
           ))}
 
-          <div className="mt-12 pt-8 border-t border-gray-200">
+          <div className="mt-12 pt-8 border-t border-stone-200">
             <h2>Pour aller plus loin</h2>
             <p>
               Pour développer votre activité, consultez nos guides sur la{' '}
