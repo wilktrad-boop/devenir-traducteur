@@ -134,21 +134,6 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="text-center bg-white rounded-lg shadow-md p-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Portraits de traducteurs
-          </h2>
-          <p className="text-gray-700 mb-6 max-w-2xl mx-auto">
-            Découvrez les parcours inspirants de traductrices et traducteurs professionnels. 
-            Leurs expériences, leurs conseils et leurs astuces pour réussir dans le métier.
-          </p>
-          <Link
-            href="/portraits"
-            className="btn inline-block bg-primary-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors"
-          >
-            Découvrir les portraits →
-          </Link>
-        </div>
       </div>
     </div>
   )

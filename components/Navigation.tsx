@@ -86,12 +86,6 @@ export default function Navigation() {
               </div>
             </div>
 
-            <Link
-              href="/portraits"
-              className="text-gray-700 hover:text-primary-600 font-medium transition-colors"
-            >
-              Portraits
-            </Link>
           </div>
         </div>
       </div>

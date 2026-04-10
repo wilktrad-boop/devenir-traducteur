@@ -113,10 +113,8 @@ export default function SeFormer() {
           Envie d'aller plus loin ?
         </h2>
         <p className="text-gray-700 mb-4">
-          Une fois formé, découvrez comment <Link href="/developper-son-activite" className="link-internal">développer votre activité</Link> 
-          {' '}et transformer votre passion en métier viable. Vous pouvez aussi consulter les 
-          {' '}<Link href="/portraits" className="link-internal">portraits de traducteurs</Link> pour 
-          découvrir des parcours inspirants.
+          Une fois formé, découvrez comment <Link href="/developper-son-activite" className="link-internal">développer votre activité</Link>
+          {' '}et transformer votre passion en métier viable.
         </p>
       </div>
     </div>

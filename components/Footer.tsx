@@ -37,7 +37,7 @@ export default function Footer() {
               <li><Link href="/logo-traducteur" className="text-gray-600 hover:text-primary-600">Logo traducteur</Link></li>
               <li><Link href="/scammer-traduction" className="text-gray-600 hover:text-primary-600">Arnaques en traduction</Link></li>
               <li><Link href="/traduire-conditions-generales-de-vente" className="text-gray-600 hover:text-primary-600">Traduire des CGV</Link></li>
-              <li><Link href="/portraits" className="text-gray-600 hover:text-primary-600">Portraits de traducteurs</Link></li>
+
             </ul>
           </div>
           <div>

@@ -123,11 +123,9 @@ export default function CompetencesCles() {
 
         <h2>Développer ces compétences</h2>
         <p>
-          Ces compétences se développent progressivement. Commencez par identifier vos points forts et 
-          vos axes d'amélioration. Pour découvrir les parcours de formation, consultez notre page sur 
-          les <Link href="/se-former/formations-possibles" className="link-internal">formations possibles</Link>. 
-          Vous pouvez aussi vous inspirer des <Link href="/portraits" className="link-internal">portraits de traducteurs</Link> 
-          {' '}pour voir comment d'autres professionnels ont développé leurs compétences.
+          Ces compétences se développent progressivement. Commencez par identifier vos points forts et
+          vos axes d'amélioration. Pour découvrir les parcours de formation, consultez notre page sur
+          les <Link href="/se-former/formations-possibles" className="link-internal">formations possibles</Link>.
         </p>
       </div>
     </div>

@@ -9,8 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Hubs
     { url: `${baseUrl}/se-former`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
     { url: `${baseUrl}/developper-son-activite`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${baseUrl}/portraits`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-
     // Se former — sous-pages
     { url: `${baseUrl}/se-former/decouvrir-le-metier`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/se-former/formations-possibles`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
@@ -40,8 +38,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/calcul-echeance-facture`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/cfe-traducteur-freelance`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
-    // Portraits
-    { url: `${baseUrl}/portraits/marie-dubois`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.6 },
-    { url: `${baseUrl}/portraits/pierre-martin`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.6 },
   ]
 }

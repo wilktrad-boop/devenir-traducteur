@@ -150,9 +150,7 @@ export default function DevelopperSonActivite() {
         <p className="text-gray-700 mb-4">
           Si vous débutez dans le métier, consultez d'abord notre rubrique
           {' '}<Link href="/se-former" className="link-internal">Se former</Link> pour acquérir
-          les compétences de base. Vous pouvez aussi vous inspirer des
-          {' '}<Link href="/portraits" className="link-internal">portraits de traducteurs</Link> pour
-          découvrir comment d'autres professionnels ont développé leur activité.
+          les compétences de base.
         </p>
       </div>
     </div>

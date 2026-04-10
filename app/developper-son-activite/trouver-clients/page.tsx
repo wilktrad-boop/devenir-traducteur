@@ -137,10 +137,8 @@ export default function TrouverClients() {
           <li>Continuer à vous former pour améliorer vos compétences et votre valeur</li>
         </ul>
         <p>
-          Pour développer votre visibilité et attirer plus de clients, découvrez nos conseils sur 
-          la <Link href="/developper-son-activite/visibilite-en-ligne" className="link-internal">visibilité en ligne</Link>. 
-          Vous pouvez aussi vous inspirer des <Link href="/portraits" className="link-internal">portraits de traducteurs</Link> 
-          {' '}pour voir comment d'autres professionnels ont développé leur clientèle.
+          Pour développer votre visibilité et attirer plus de clients, découvrez nos conseils sur
+          la <Link href="/developper-son-activite/visibilite-en-ligne" className="link-internal">visibilité en ligne</Link>.
         </p>
       </div>
     </div>
