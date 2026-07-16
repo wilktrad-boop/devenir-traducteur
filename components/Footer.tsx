@@ -15,6 +15,8 @@ export default function Footer() {
               <li><Link href="/se-former/outils-traducteur" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Outils du traducteur</Link></li>
               <li><Link href="/formation-traduction-en-ligne" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Formation en ligne</Link></li>
               <li><Link href="/formation-traducteur-cned" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Formation CNED</Link></li>
+              <li><Link href="/devenir-traducteur-assermente" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Devenir traducteur assermenté</Link></li>
+              <li><Link href="/devenir-traducteur-sans-diplome" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Devenir traducteur sans diplôme</Link></li>
             </ul>
           </div>
           <div>
@@ -47,8 +49,19 @@ export default function Footer() {
             </p>
           </div>
         </div>
-        <div className="mt-10 pt-8 border-t border-stone-800 text-center text-sm text-stone-500">
+        <div className="mt-10 pt-8 border-t border-stone-800 text-center text-sm text-stone-500 space-y-2">
           <p>&copy; {new Date().getFullYear()} Devenir Traducteur. Tous droits réservés.</p>
+          <p>
+            Site édité par{' '}
+            <a
+              href="https://timevo.io"
+              target="_blank"
+              rel="noopener"
+              className="text-stone-400 hover:text-primary-400 transition-colors underline underline-offset-4"
+            >
+              Timevo.io
+            </a>
+          </p>
         </div>
       </div>
     </footer>
