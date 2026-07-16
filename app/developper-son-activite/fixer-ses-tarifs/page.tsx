@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Fixer ses tarifs de traduction : méthode et conseils',
   description: "Comment fixer ses tarifs de traduction : tarif au mot, à l'heure, forfait. Méthode de calcul et facteurs à prendre en compte pour être rémunéré à sa juste valeur.",
+  alternates: canonical('/developper-son-activite/fixer-ses-tarifs'),
 }
 
 export default function FixerSesTarifs() {

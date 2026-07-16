@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Organisation et gestion quotidienne du traducteur freelance',
   description: "Gestion du temps, facturation, relation client, archivage : les aspects pratiques pour gérer efficacement votre activité de traduction au jour le jour.",
+  alternates: canonical('/developper-son-activite/organisation-gestion'),
 }
 
 export default function OrganisationGestion() {

@@ -5,12 +5,14 @@ import CalloutBox from '@/components/CalloutBox'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
+import { canonical } from '@/lib/seo'
 
 const metadataPage = getPageMetadata('/temoignage-clients')!
 
 export const metadata: Metadata = {
   title: metadataPage.title,
   description: metadataPage.description,
+  alternates: canonical('/temoignage-clients'),
 }
 
 const faqItems: FAQItem[] = [

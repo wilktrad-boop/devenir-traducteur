@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Trouver ses premiers clients en traduction : agences et clients directs',
   description: "Comment trouver vos premiers clients en traduction : agences de traduction, clients directs, réseaux professionnels. Stratégies pour développer votre portefeuille client.",
+  alternates: canonical('/developper-son-activite/trouver-clients'),
 }
 
 export default function TrouverClients() {

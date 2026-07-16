@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
 import CalloutBox from '@/components/CalloutBox'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: "Développer son activité de traduction : guide complet",
   description: "Guide complet pour développer votre activité de traducteur freelance : tarifs, devis, trouver des clients, visibilité en ligne et gestion quotidienne.",
+  alternates: canonical('/developper-son-activite'),
 }
 
 export default function DevelopperSonActivite() {

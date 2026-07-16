@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Outils du traducteur : TAO, dictionnaires et gestion de projets',
   description: "Les outils essentiels du traducteur moderne : logiciels TAO, dictionnaires spécialisés, outils de recherche, de traitement de texte et de contrôle qualité.",
+  alternates: canonical('/se-former/outils-traducteur'),
 }
 
 export default function OutilsTraducteur() {

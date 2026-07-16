@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Formations pour devenir traducteur : université, écoles, auto-formation',
   description: 'Université, écoles spécialisées, auto-formation : les différentes voies pour acquérir les compétences nécessaires au métier de traducteur.',
+  alternates: canonical('/se-former/formations-possibles'),
 }
 
 export default function FormationsPossibles() {

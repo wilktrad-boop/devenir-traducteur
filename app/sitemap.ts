@@ -1,54 +1,57 @@
 import { MetadataRoute } from 'next'
 import { getAllPosts } from '@/lib/blog'
+import { SITE_URL, canonical } from '@/lib/seo'
 
-const baseUrl = 'https://devenir-traducteur.fr'
+// Le site tourne avec trailingSlash: true : toute URL sans slash final répond en 308.
+// On passe donc chaque entrée par canonical() pour ne déclarer que des URLs finales.
+const url = (path: string) => canonical(path).canonical
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts = getAllPosts().map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}`,
+    url: url(`/blog/${post.slug}`),
     lastModified: new Date(post.date),
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }))
 
   return [
-    { url: `${baseUrl}/`, lastModified: new Date(), changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${SITE_URL}/`, lastModified: new Date(), changeFrequency: 'weekly', priority: 1.0 },
 
     // Hubs
-    { url: `${baseUrl}/se-former`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${baseUrl}/developper-son-activite`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
+    { url: url('/se-former'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
+    { url: url('/developper-son-activite'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
 
     // Blog
-    { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
+    { url: url('/blog'), lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
     ...blogPosts,
 
     // Se former — sous-pages
-    { url: `${baseUrl}/se-former/decouvrir-le-metier`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/se-former/formations-possibles`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/se-former/choisir-specialisation`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/se-former/competences-cles`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/se-former/outils-traducteur`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/se-former/decouvrir-le-metier'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/se-former/formations-possibles'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/se-former/choisir-specialisation'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/se-former/competences-cles'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/se-former/outils-traducteur'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
 
     // Se former — pages racine rattachées
-    { url: `${baseUrl}/formation-traduction-en-ligne`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/formation-traducteur-cned`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/traduire-conditions-generales-de-vente`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: url('/formation-traduction-en-ligne'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/formation-traducteur-cned'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/traduire-conditions-generales-de-vente'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
     // Développer son activité — sous-pages
-    { url: `${baseUrl}/developper-son-activite/fixer-ses-tarifs`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/developper-son-activite/rentabilite`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/developper-son-activite/trouver-clients`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/developper-son-activite/visibilite-en-ligne`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/developper-son-activite/organisation-gestion`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: url('/developper-son-activite/fixer-ses-tarifs'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: url('/developper-son-activite/rentabilite'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/developper-son-activite/trouver-clients'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/developper-son-activite/visibilite-en-ligne'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/developper-son-activite/organisation-gestion'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
     // Développer son activité — pages racine rattachées
-    { url: `${baseUrl}/tarif-traducteur`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${baseUrl}/devis-traduction`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/cv-traducteur`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/logo-traducteur`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/temoignage-clients`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/scammer-traduction`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/calcul-echeance-facture`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/cfe-traducteur-freelance`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: url('/tarif-traducteur'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
+    { url: url('/devis-traduction'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/cv-traducteur'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/logo-traducteur'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: url('/temoignage-clients'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: url('/scammer-traduction'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: url('/calcul-echeance-facture'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: url('/cfe-traducteur-freelance'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
   ]
 }

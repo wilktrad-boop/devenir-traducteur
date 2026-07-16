@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Visibilité en ligne pour traducteur freelance : site, réseaux, SEO',
   description: "Comment développer votre présence en ligne en tant que traducteur : profil professionnel, réseaux sociaux, site web et optimisation pour les moteurs de recherche.",
+  alternates: canonical('/developper-son-activite/visibilite-en-ligne'),
 }
 
 export default function VisibiliteEnLigne() {

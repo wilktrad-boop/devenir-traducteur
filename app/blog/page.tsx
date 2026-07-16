@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import Breadcrumb from '@/components/Breadcrumb'
 import BlogCard from '@/components/BlogCard'
 import { getAllPosts } from '@/lib/blog'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Blog - Devenir Traducteur',
   description: 'Articles, conseils et actualités sur le métier de traducteur. Formation, business, outils et retours d\'expérience.',
+  alternates: canonical('/blog'),
 }
 
 export default function BlogPage() {

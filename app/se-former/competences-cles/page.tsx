@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Compétences clés du traducteur professionnel',
   description: 'Les compétences fondamentales à développer pour exercer le métier de traducteur : maîtrise linguistique, rédaction, recherche, rigueur et compétences techniques.',
+  alternates: canonical('/se-former/competences-cles'),
 }
 
 export default function CompetencesCles() {

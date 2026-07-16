@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import Breadcrumb from '@/components/Breadcrumb'
 import { getAllPosts, getPostBySlug } from '@/lib/blog'
+import { canonical } from '@/lib/seo'
 
 export function generateStaticParams() {
   const posts = getAllPosts()
@@ -15,6 +16,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   return {
     title: `${post.title} - Blog Devenir Traducteur`,
     description: post.description,
+    alternates: canonical(`/blog/${post.slug}`),
   }
 }
 

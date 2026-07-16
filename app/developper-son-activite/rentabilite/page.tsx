@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Comprendre la rentabilité de son activité de traduction',
   description: "Calculer votre revenu réel, optimiser votre productivité et améliorer la rentabilité de votre activité de traduction freelance. Méthodes et indicateurs clés.",
+  alternates: canonical('/developper-son-activite/rentabilite'),
 }
 
 export default function Rentabilite() {

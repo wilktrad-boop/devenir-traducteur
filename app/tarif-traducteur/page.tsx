@@ -4,12 +4,14 @@ import Breadcrumb from '@/components/Breadcrumb'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
+import { canonical } from '@/lib/seo'
 
 const metadataPage = getPageMetadata('/tarif-traducteur')!
 
 export const metadata: Metadata = {
   title: metadataPage.title,
   description: metadataPage.description,
+  alternates: canonical('/tarif-traducteur'),
 }
 
 const faqItems: FAQItem[] = [

@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
 import CalloutBox from '@/components/CalloutBox'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Se former au métier de traducteur : parcours et formations',
   description: 'Tout savoir pour se former au métier de traducteur : formations universitaires, en ligne, auto-formation, compétences clés et outils essentiels.',
+  alternates: canonical('/se-former'),
 }
 
 export default function SeFormer() {

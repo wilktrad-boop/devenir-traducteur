@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Choisir sa spécialisation en traduction : technique, juridique, médicale',
   description: 'Comment identifier et développer votre spécialisation en traduction. Comparatif des domaines (technique, juridique, médical, marketing) et conseils pour se différencier.',
+  alternates: canonical('/se-former/choisir-specialisation'),
 }
 
 export default function ChoisirSpecialisation() {

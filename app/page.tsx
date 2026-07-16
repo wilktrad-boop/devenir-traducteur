@@ -1,6 +1,13 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogCard from '@/components/BlogCard'
 import { getRecentPosts } from '@/lib/blog'
+import { canonical } from '@/lib/seo'
+
+// Le titre et la description viennent du layout : seule la canonical est propre à la home.
+export const metadata: Metadata = {
+  alternates: canonical('/'),
+}
 
 export default function Home() {
   const recentPosts = getRecentPosts(3)

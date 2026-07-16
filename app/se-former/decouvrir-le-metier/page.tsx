@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Découvrir le métier de traducteur : réalités et débouchés',
   description: "Qu'est-ce qu'un traducteur professionnel ? Types de traduction, réalités du métier et débouchés. Guide pour comprendre ce que signifie être traducteur aujourd'hui.",
+  alternates: canonical('/se-former/decouvrir-le-metier'),
 }
 
 export default function DecouvrirLeMetier() {
