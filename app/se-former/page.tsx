@@ -109,6 +109,16 @@ export default function SeFormer() {
             organisation : l&apos;équipement essentiel pour travailler efficacement.
           </p>
         </Link>
+
+        <Link href="/devenir-traducteur-assermente" className="card group">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+            Devenir traducteur assermenté
+          </h2>
+          <p className="text-stone-600">
+            Aucun diplôme requis, mais une candidature annuelle devant une cour d&apos;appel :
+            la procédure complète, le dossier dématérialisé et la date limite du 1er mars.
+          </p>
+        </Link>
       </div>
 
       <CalloutBox title="Envie d'aller plus loin ?">

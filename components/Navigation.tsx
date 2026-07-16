@@ -8,6 +8,7 @@ const seFormerLinks = [
   { href: '/se-former/formations-possibles', label: 'Formations possibles' },
   { href: '/formation-traduction-en-ligne', label: 'Formation en ligne' },
   { href: '/formation-traducteur-cned', label: 'Formation CNED' },
+  { href: '/devenir-traducteur-assermente', label: 'Devenir traducteur assermenté' },
   { href: '/se-former/choisir-specialisation', label: 'Choisir sa spécialisation' },
   { href: '/se-former/competences-cles', label: 'Compétences clés' },
   { href: '/se-former/outils-traducteur', label: 'Outils du traducteur' },

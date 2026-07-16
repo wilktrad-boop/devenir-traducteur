@@ -289,6 +289,11 @@ export default function FormationTraducteurCNED() {
               <Link href="/se-former/formations-possibles" className="link-internal">les formations possibles</Link>, et{' '}
               <Link href="/se-former/choisir-specialisation" className="link-internal">le choix de spécialisation</Link>.
             </p>
+            <p>
+              Si vous visez la traduction officielle, sachez qu&apos;aucun diplôme n&apos;est requis pour{' '}
+              <Link href="/devenir-traducteur-assermente" className="link-internal">devenir traducteur assermenté</Link> :
+              c&apos;est une candidature annuelle devant une cour d&apos;appel, à déposer avant le 1er mars.
+            </p>
           </div>
         </div>
       </div>

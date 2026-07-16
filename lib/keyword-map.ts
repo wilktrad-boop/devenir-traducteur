@@ -163,6 +163,23 @@ export const keywordMap: PageMetadata[] = [
     description: 'Analyse de la formation traducteur du CNED : contenu, tarifs, avis. Alternatives pour se former à la traduction à distance ou sans diplôme.',
   },
   {
+    slug: '/devenir-traducteur-assermente',
+    silo: 'Se former',
+    primaryKeyword: 'devenir traducteur assermenté',
+    secondaryKeywords: [
+      'comment devenir traducteur assermenté',
+      'devenir traducteur assermenté sans diplôme',
+      'formation traducteur assermenté',
+      'devenir traducteur assermenté cour d\'appel',
+      'expert traducteur-interprète',
+      'assermentation traducteur',
+      'dossier traducteur assermenté',
+      'devenir interprète assermenté',
+    ],
+    title: 'Devenir traducteur assermenté : la procédure complète 2027',
+    description: 'La procédure réelle pour devenir expert traducteur-interprète : dossier dématérialisé, date limite du 1er mars, tribunal destinataire, calendrier et période probatoire.',
+  },
+  {
     slug: '/traduire-conditions-generales-de-vente',
     silo: 'Se former',
     primaryKeyword: 'traduire des conditions générales de vente',

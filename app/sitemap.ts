@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Se former — pages racine rattachées
     { url: url('/formation-traduction-en-ligne'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
     { url: url('/formation-traducteur-cned'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    { url: url('/devenir-traducteur-assermente'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
     { url: url('/traduire-conditions-generales-de-vente'), lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
     // Développer son activité — sous-pages
