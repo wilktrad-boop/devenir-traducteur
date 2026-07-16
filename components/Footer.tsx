@@ -54,7 +54,7 @@ export default function Footer() {
           <p>
             Site édité par{' '}
             <a
-              href="https://timevo.io"
+              href="https://www.timevo.io/"
               target="_blank"
               rel="noopener"
               className="text-stone-400 hover:text-primary-400 transition-colors underline underline-offset-4"
