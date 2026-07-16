@@ -163,6 +163,22 @@ export const keywordMap: PageMetadata[] = [
     description: 'Analyse de la formation traducteur du CNED : contenu, tarifs, avis. Alternatives pour se former à la traduction à distance ou sans diplôme.',
   },
   {
+    slug: '/devenir-traducteur-sans-diplome',
+    silo: 'Se former',
+    primaryKeyword: 'devenir traducteur sans diplôme',
+    secondaryKeywords: [
+      'comment devenir traducteur sans diplôme',
+      'devenir traducteur en ligne sans diplôme',
+      'traducteur freelance sans diplôme',
+      'être traducteur sans diplôme',
+      'test pour devenir traducteur',
+      'iso 17100 qualification traducteur',
+      'devenir traducteur assermenté sans diplôme',
+    ],
+    title: 'Devenir traducteur sans diplôme : les deux voies reconnues',
+    description: 'Aucun diplôme n\'est exigé pour traduire. La norme ISO 17100 suivie par les agences ouvre deux voies sans diplôme : lesquelles, et comment prouver ses compétences.',
+  },
+  {
     slug: '/devenir-traducteur-assermente',
     silo: 'Se former',
     primaryKeyword: 'devenir traducteur assermenté',

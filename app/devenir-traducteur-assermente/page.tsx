@@ -106,6 +106,11 @@ export default function DevenirTraducteurAssermente() {
             Autrement dit, le dossier est jugé sur la <strong>réalité de votre pratique</strong>, pas sur vos titres. Un traducteur sans diplôme mais avec une activité établie, documentée, avec des clients et un volume réel, est recevable. Un titulaire de master sans aucune pratique professionnelle ne l&apos;est pas. C&apos;est exactement l&apos;inverse de ce que la plupart des candidats supposent.
           </p>
           <p>
+            Cette logique n&apos;est pas propre à l&apos;expertise judiciaire : c&apos;est celle de tout le secteur. Notre guide{' '}
+            <Link href="/devenir-traducteur-sans-diplome" className="link-internal">devenir traducteur sans diplôme</Link>{' '}
+            détaille les deux voies reconnues par la norme ISO 17100, que les agences appliquent.
+          </p>
+          <p>
             Notez une exception qui vous concerne directement : la condition d&apos;exercer son activité principale dans le ressort de la cour d&apos;appel, applicable aux autres spécialités, <strong>ne s&apos;applique pas à la traduction</strong>. Vous pouvez donc candidater auprès d&apos;une cour d&apos;appel dans le ressort de laquelle vous n&apos;exercez pas.
           </p>
 

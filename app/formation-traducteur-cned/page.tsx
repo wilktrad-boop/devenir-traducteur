@@ -205,7 +205,9 @@ export default function FormationTraducteurCNED() {
 
           <h2>Se former sans diplôme : est-ce possible ?</h2>
           <p>
-            Oui, il est possible de devenir traducteur sans diplôme formel, mais c'est plus difficile :
+            Oui. La profession n&apos;est pas réglementée, et la norme ISO 17100 que suivent les agences reconnaît deux voies sans diplôme de traduction — notre guide{' '}
+            <Link href="/devenir-traducteur-sans-diplome" className="link-internal">devenir traducteur sans diplôme</Link>{' '}
+            les détaille. En résumé :
           </p>
           <ul>
             <li><strong>Compétences linguistiques</strong> : vous devez avoir un excellent niveau dans au moins 2 langues</li>

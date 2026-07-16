@@ -119,6 +119,16 @@ export default function SeFormer() {
             la procédure complète, le dossier dématérialisé et la date limite du 1er mars.
           </p>
         </Link>
+
+        <Link href="/devenir-traducteur-sans-diplome" className="card group">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+            Devenir traducteur sans diplôme
+          </h2>
+          <p className="text-stone-600">
+            La profession n&apos;est pas réglementée, et la norme ISO 17100 ouvre deux voies
+            chiffrées sans diplôme : lesquelles, et ce qui le remplace vraiment.
+          </p>
+        </Link>
       </div>
 
       <CalloutBox title="Envie d'aller plus loin ?">
