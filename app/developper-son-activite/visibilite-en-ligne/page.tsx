@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import FormationSFT from '@/components/FormationSFT'
 import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
@@ -102,6 +103,10 @@ export default function VisibiliteEnLigne() {
           <li><strong>Profils optimisés</strong> : remplissez complètement vos profils sur les différentes 
           plateformes</li>
         </ul>
+        <p>
+          Le référencement est aussi une spécialité de traduction à part entière : voir notre article pour{' '}
+          <Link href="/blog/devenir-traducteur-seo" className="link-internal">devenir traducteur SEO</Link>.
+        </p>
 
         <h2>Construire votre réseau</h2>
         <p>
@@ -147,6 +152,9 @@ export default function VisibiliteEnLigne() {
           {' '}et consultez nos conseils sur <Link href="/developper-son-activite/organisation-gestion" className="link-internal">l'organisation et la gestion</Link> 
           {' '}pour gérer efficacement votre activité.
         </p>
+
+        <FormationSFT id="visibilite" />
+        <FormationSFT id="linkedin" />
       </div>
     </div>
   )

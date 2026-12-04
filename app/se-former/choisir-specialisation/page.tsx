@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import FormationSFT from '@/components/FormationSFT'
 import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
@@ -70,6 +71,11 @@ export default function ChoisirSpecialisation() {
           Sites web, publicités, brochures, contenus de réseaux sociaux. La traduction marketing demande 
           de la créativité et une excellente compréhension des enjeux culturels et commerciaux.
         </p>
+        <p>
+          Une variante en forte demande : la traduction orientée référencement, où l&apos;on traduit des pages
+          pour qu&apos;elles soient trouvées dans Google, pas seulement lues. Voir{' '}
+          <Link href="/blog/devenir-traducteur-seo" className="link-internal">devenir traducteur SEO</Link>.
+        </p>
 
         <h3>Traduction financière</h3>
         <p>
@@ -114,6 +120,8 @@ export default function ChoisirSpecialisation() {
           Une fois spécialisé, découvrez comment <Link href="/developper-son-activite" className="link-internal">développer votre activité</Link> 
           {' '}et mettre en valeur votre expertise.
         </p>
+
+        <FormationSFT id="seo" />
       </div>
     </div>
   )

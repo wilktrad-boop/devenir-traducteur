@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import FormationSFT from '@/components/FormationSFT'
 import { canonical } from '@/lib/seo'
 
 export const metadata: Metadata = {
@@ -139,6 +140,8 @@ export default function TrouverClients() {
           Pour développer votre visibilité et attirer plus de clients, découvrez nos conseils sur
           la <Link href="/developper-son-activite/visibilite-en-ligne" className="link-internal">visibilité en ligne</Link>.
         </p>
+
+        <FormationSFT id="linkedin" />
       </div>
     </div>
   )
