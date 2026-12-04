@@ -47,7 +47,7 @@ export default function SeFormer() {
             Formation traducteur CNED
           </h2>
           <p className="text-stone-600">
-            Analyse de la formation traducteur du CNED : contenu, tarifs, avis. Alternatives pour se former à la traduction à distance ou sans diplôme.
+            Le CNED ne forme pas au métier de traducteur : ce qu&apos;il propose vraiment (langues, CAPES, agrégation) et où suivre une formation de traduction à distance.
           </p>
         </Link>
 
@@ -116,7 +116,17 @@ export default function SeFormer() {
           </h2>
           <p className="text-stone-600">
             Aucun diplôme requis, mais une candidature annuelle devant une cour d&apos;appel :
-            la procédure complète, le dossier dématérialisé et la date limite du 1er mars.
+            la campagne 2027, le tribunal à viser, les pièces, la formation obligatoire et le serment.
+          </p>
+        </Link>
+
+        <Link href="/devenir-interprete-judiciaire" className="card group">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+            Devenir interprète judiciaire
+          </h2>
+          <p className="text-stone-600">
+            Interpréter pour la police ou les tribunaux : les trois voies (cour d&apos;appel, liste du
+            procureur, réquisition hors liste), leurs conditions et les tarifs horaires.
           </p>
         </Link>
 

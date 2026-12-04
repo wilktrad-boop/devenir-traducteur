@@ -16,6 +16,7 @@ export default function Footer() {
               <li><Link href="/formation-traduction-en-ligne" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Formation en ligne</Link></li>
               <li><Link href="/formation-traducteur-cned" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Formation CNED</Link></li>
               <li><Link href="/devenir-traducteur-assermente" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Devenir traducteur assermenté</Link></li>
+              <li><Link href="/devenir-interprete-judiciaire" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Devenir interprète judiciaire</Link></li>
               <li><Link href="/devenir-traducteur-sans-diplome" className="text-stone-400 hover:text-primary-400 transition-colors text-sm">Devenir traducteur sans diplôme</Link></li>
             </ul>
           </div>
@@ -46,6 +47,11 @@ export default function Footer() {
             <h3 className="font-display font-semibold text-white mb-4 text-lg">À propos</h3>
             <p className="text-stone-400 text-sm leading-relaxed">
               Ressource pédagogique pour celles et ceux qui souhaitent devenir traducteur ou traductrice professionnel.
+            </p>
+            <p className="mt-3">
+              <Link href="/a-propos" className="text-stone-400 hover:text-primary-400 transition-colors text-sm underline underline-offset-4">
+                Qui écrit ce site
+              </Link>
             </p>
           </div>
         </div>

@@ -114,7 +114,7 @@ export const keywordMap: PageMetadata[] = [
       '30 jours calendaires calcul',
     ],
     title: 'Calcul échéance facture : comprendre les délais de paiement',
-    description: 'Guide pour calculer correctement les dates d\'échéance de facture : 30 jours fin de mois, 45 jours, etc. Exemples et méthodes de calcul.',
+    description: 'Calculer une échéance de facture : 30 jours, 30 ou 45 jours fin de mois (les deux méthodes admises), plafonds légaux et exemples sur 2027.',
   },
   {
     slug: '/cfe-traducteur-freelance',
@@ -129,7 +129,7 @@ export const keywordMap: PageMetadata[] = [
       'anticiper charges traducteur',
     ],
     title: 'CFE traducteur freelance : comprendre et calculer la cotisation foncière',
-    description: 'Guide complet sur la CFE (cotisation foncière des entreprises) pour traducteurs freelances. Calcul, exonérations et échéances de paiement.',
+    description: 'CFE d’un traducteur freelance en 2026 : échéance du 15 décembre, exonération l’année de création et sous 5 000 € de CA, base minimum à domicile.',
   },
   // SILO : Se former
   {
@@ -159,8 +159,8 @@ export const keywordMap: PageMetadata[] = [
       'se former sans diplôme traduction',
       'parcours pour devenir traducteur',
     ],
-    title: 'Formation traducteur CNED : avis et alternatives',
-    description: 'Analyse de la formation traducteur du CNED : contenu, tarifs, avis. Alternatives pour se former à la traduction à distance ou sans diplôme.',
+    title: 'Formation traducteur CNED : ce qui existe vraiment',
+    description: 'Le CNED ne forme pas au métier de traducteur. Ce qu’il propose (langues, CAPES, agrégation) et où suivre une vraie formation de traduction à distance.',
   },
   {
     slug: '/devenir-traducteur-sans-diplome',
@@ -193,7 +193,22 @@ export const keywordMap: PageMetadata[] = [
       'devenir interprète assermenté',
     ],
     title: 'Devenir traducteur assermenté : la procédure complète 2027',
-    description: 'La procédure réelle pour devenir expert traducteur-interprète : dossier dématérialisé, date limite du 1er mars, tribunal destinataire, calendrier et période probatoire.',
+    description: 'Campagne 2027 : dossier en ligne avant le 1er mars, tribunal du siège de la cour d’appel, pièces, formation obligatoire, serment et tarifs des missions.',
+  },
+  {
+    slug: '/devenir-interprete-judiciaire',
+    silo: 'Se former',
+    primaryKeyword: 'interprète judiciaire',
+    secondaryKeywords: [
+      'devenir interprète pour la police',
+      'devenir interprète judiciaire',
+      'interprète police judiciaire',
+      'traducteur judiciaire',
+      'interprète garde à vue',
+      'liste CESEDA interprète',
+    ],
+    title: 'Devenir interprète judiciaire ou pour la police : les 3 voies',
+    description: 'Interprète pour la police, la gendarmerie ou les tribunaux : liste de la cour d’appel, liste du procureur, réquisition hors liste, conditions et tarifs horaires.',
   },
   {
     slug: '/traduire-conditions-generales-de-vente',
