@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import Breadcrumb from '@/components/Breadcrumb'
+import FormationSFT from '@/components/FormationSFT'
 import { getAllPosts, getPostBySlug } from '@/lib/blog'
 import { canonical } from '@/lib/seo'
 
@@ -21,6 +22,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 const mdxComponents = {
+  FormationSFT,
   h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
     <h2 className="text-2xl font-display font-semibold text-stone-800 mt-10 mb-4" {...props} />
   ),
@@ -95,6 +97,14 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               year: 'numeric',
             })}
           </time>
+          {post.author === 'Willy Paul' && (
+            <span className="text-sm text-stone-500">
+              · par{' '}
+              <Link href="/a-propos" className="font-medium text-stone-700 hover:text-primary-600 underline underline-offset-2 decoration-stone-300">
+                Willy Paul
+              </Link>
+            </span>
+          )}
         </div>
 
         <h1 className="text-3xl md:text-4xl font-bold font-display text-stone-900 mb-6">
