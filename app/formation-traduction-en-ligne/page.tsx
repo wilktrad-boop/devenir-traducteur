@@ -17,15 +17,15 @@ export const metadata: Metadata = {
 const faqItems: FAQItem[] = [
   {
     question: 'Une formation en ligne en traduction est-elle reconnue par les employeurs ?',
-    answer: 'Cela dépend de la formation. Les formations universitaires à distance (CNED, universités) sont généralement reconnues. Les formations privées en ligne varient : certaines sont très reconnues (formations certifiantes, avec stage), d\'autres moins. L\'important est de vérifier les certifications, les partenariats, et les retours d\'anciens étudiants. Complétez toujours par une expérience pratique (stages, projets).',
+    answer: 'Cela dépend de la formation. Les formations universitaires à distance (licences et masters proposés par les universités) sont reconnues. Les formations privées en ligne varient : certaines sont très reconnues (formations certifiantes, avec stage), d\'autres moins. L\'important est de vérifier les certifications, les partenariats, et les retours d\'anciens étudiants. Complétez toujours par une expérience pratique (stages, projets).',
   },
   {
     question: 'Combien coûte une formation en traduction en ligne ?',
-    answer: 'Les prix varient considérablement : de 500€ à 10 000€+ selon le type de formation. Les formations universitaires à distance (CNED) coûtent généralement 1 000-3 000€ par an. Les formations privées certifiantes peuvent coûter 2 000-5 000€. Les MOOCs et formations courtes coûtent 50-500€. Comparez les offres et vérifiez ce qui est inclus (support, certification, stage).',
+    answer: 'Les prix varient considérablement : de 500€ à 10 000€+ selon le type de formation. Les formations universitaires à distance suivent en principe les droits d\'inscription universitaires, auxquels s\'ajoutent parfois des frais d\'enseignement à distance. Les formations privées certifiantes peuvent coûter 2 000-5 000€. Les MOOCs et formations courtes coûtent 50-500€. Comparez les offres et vérifiez ce qui est inclus (support, certification, stage).',
   },
   {
     question: 'Quelle est la meilleure formation en ligne pour devenir traducteur ?',
-    answer: 'Il n\'y a pas de "meilleure" formation universelle. Le choix dépend de votre situation : niveau initial, budget, temps disponible, objectifs. Les formations universitaires (CNED, universités) offrent une base solide. Les formations privées spécialisées peuvent être plus pratiques. Les meilleures formations combinent théorie, pratique, outils TAO, et stages. Comparez les programmes, certifications, et avis d\'anciens étudiants.',
+    answer: 'Il n\'y a pas de "meilleure" formation universelle. Le choix dépend de votre situation : niveau initial, budget, temps disponible, objectifs. Les formations universitaires offrent une base solide. Les formations privées spécialisées peuvent être plus pratiques. Les meilleures formations combinent théorie, pratique, outils TAO, et stages. Comparez les programmes, certifications, et avis d\'anciens étudiants.',
   },
   {
     question: 'Peut-on se former à la traduction en ligne sans diplôme préalable ?',
@@ -84,7 +84,8 @@ export default function FormationTraductionEnLigne() {
             <strong>Inconvénients</strong> : durée longue (3-5 ans), coût élevé, moins de pratique immédiate
           </p>
           <p>
-            <strong>Exemples</strong> : CNED (formation traducteur), universités avec formations à distance
+            <strong>Exemples</strong> : licences LEA en enseignement à distance (Strasbourg, Paris Nanterre, Rouen…). Attention, contrairement à ce qu&apos;on lit souvent, le CNED ne propose pas de formation de traducteur : voir{' '}
+            <Link href="/formation-traducteur-cned" className="link-internal">ce que le CNED propose vraiment</Link>.
           </p>
 
           <h3>2. Formations privées certifiantes</h3>
@@ -155,8 +156,8 @@ export default function FormationTraductionEnLigne() {
           
           <h3>Formations universitaires</h3>
           <ul>
-            <li><strong>CNED</strong> : formation traducteur à distance, reconnue</li>
-            <li><strong>Universités</strong> : nombreuses universités proposent des masters en traduction à distance</li>
+            <li><strong>Licence LEA à distance</strong> : proposée par plusieurs universités, porte d&apos;entrée vers les masters</li>
+            <li><strong>Masters de traduction</strong> : la liste des formations reconnues est tenue par l&apos;AFFUMT et le réseau européen EMT ; certains ont un parcours à distance</li>
           </ul>
 
           <h3>Formations privées</h3>
@@ -169,6 +170,8 @@ export default function FormationTraductionEnLigne() {
           <ul>
             <li><strong>Coursera, edX</strong> : cours en ligne sur la traduction</li>
             <li><strong>Formations courtes</strong> : spécialisation sur un domaine ou un outil</li>
+            <li><strong>SFT Services</strong> : l&apos;organisme de formation de la Société française des traducteurs propose des sessions courtes à distance (post-édition, traduction SEO, visibilité, expertise judiciaire), finançables par le FIF PL pour les traducteurs en libéral — voir le{' '}
+              <a href="https://sft-services.fr/catalogue/" className="link-internal" target="_blank" rel="noopener">catalogue</a></li>
           </ul>
 
           <p>

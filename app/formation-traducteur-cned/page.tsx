@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import AuthorBox from '@/components/AuthorBox'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
@@ -16,24 +17,20 @@ export const metadata: Metadata = {
 
 const faqItems: FAQItem[] = [
   {
-    question: 'La formation traducteur CNED est-elle reconnue par les employeurs ?',
-    answer: 'Oui, la formation traducteur du CNED est reconnue car le CNED est un établissement public sous tutelle du ministère de l\'Éducation nationale. Le diplôme obtenu a la même valeur qu\'un diplôme universitaire classique. Cependant, la reconnaissance dépend aussi de votre spécialisation, de votre expérience, et de vos compétences pratiques. Complétez toujours par des stages et de l\'expérience professionnelle.',
+    question: 'Le CNED propose-t-il une formation de traducteur ?',
+    answer: 'Non. Le CNED ne propose ni formation au métier de traducteur, ni diplôme de traduction, ni licence LEA ou LLCER : son catalogue n\'en contient aucune. Il propose des cours de langues en ligne et des préparations aux concours de l\'enseignement (CAPES, agrégation) qui comportent des épreuves de traduction. Les sites qui décrivent une « formation traducteur CNED » avec licence et master se trompent.',
   },
   {
-    question: 'Combien coûte la formation traducteur CNED ?',
-    answer: 'Le coût de la formation traducteur CNED varie selon le niveau (licence, master) et votre situation (étudiant, salarié, demandeur d\'emploi). En général, comptez entre 1 000€ et 3 000€ par an. Des tarifs réduits sont proposés pour les demandeurs d\'emploi et certaines situations. Consultez le site du CNED pour les tarifs exacts et les possibilités de financement.',
+    question: 'Où suivre une formation de traduction à distance ?',
+    answer: 'Pour un diplôme, auprès des universités : plusieurs proposent une licence LEA (langues étrangères appliquées) en enseignement à distance, par exemple Strasbourg, Paris Nanterre ou Rouen. Pour les masters professionnels de traduction, les listes de l\'AFFUMT et du réseau européen EMT recensent les formations reconnues ; vérifiez auprès de chacune si un parcours à distance existe. Pour se perfectionner une fois en activité, il existe des formations courtes à distance, comme celles de SFT Services.',
   },
   {
-    question: 'Peut-on se former au CNED sans avoir le baccalauréat ?',
-    answer: 'Pour les formations de niveau licence et master, le baccalauréat est généralement requis. Cependant, le CNED propose aussi des formations de niveau inférieur et des préparations. Contactez le CNED pour connaître les prérequis exacts selon la formation que vous souhaitez suivre. Des équivalences peuvent être possibles selon votre expérience professionnelle.',
+    question: 'Les cours de langue du CNED sont-ils utiles pour devenir traducteur ?',
+    answer: 'Ils peuvent aider à consolider une langue, mais ils ne forment pas à la traduction et ne délivrent pas de certification. Un traducteur travaille vers sa langue maternelle à partir d\'une langue maîtrisée au niveau C1-C2 : les cours #JeVeuxParler du CNED vont jusqu\'au C1. La préparation au CAPES ou à l\'agrégation de langues, avec ses épreuves de thème et de version, est un entraînement plus proche de la traduction.',
   },
   {
-    question: 'Quelles sont les alternatives à la formation CNED en traduction ?',
-    answer: 'Plusieurs alternatives existent : formations universitaires en présentiel, formations privées certifiantes, MOOCs et formations courtes en ligne, auto-formation avec stages, formations spécialisées par domaine (juridique, médical, technique). Le choix dépend de votre situation, budget, et objectifs. Comparez les programmes, coûts, et reconnaissances avant de décider.',
-  },
-  {
-    question: 'La formation CNED inclut-elle l\'apprentissage des outils TAO ?',
-    answer: 'Le programme CNED inclut généralement une introduction aux outils de traduction assistée par ordinateur (TAO), mais le niveau de détail peut varier. Pour une maîtrise approfondie des outils TAO (SDL Trados, MemoQ, etc.), vous devrez peut-être compléter par des formations spécifiques ou de l\'auto-formation. Vérifiez le programme détaillé de la formation qui vous intéresse.',
+    question: 'Peut-on devenir traducteur sans diplôme ?',
+    answer: 'Oui. La profession n\'est pas réglementée, et la norme ISO 17100 appliquée par les agences reconnaît deux profils sans diplôme de traduction : un diplôme dans un autre domaine avec deux ans d\'expérience à temps plein, ou cinq ans d\'expérience professionnelle à temps plein.',
   },
 ]
 
@@ -50,229 +47,85 @@ export default function FormationTraducteurCNED() {
           ]} />
 
           <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
-            Formation traducteur CNED : avis et alternatives
+            Formation traducteur CNED : ce qui existe vraiment, et les alternatives
           </h1>
 
-          <p className="text-xl text-stone-700 mb-8 leading-relaxed">
-            Le CNED (Centre National d'Enseignement à Distance) propose une formation traducteur reconnue, accessible à distance. Cette formation est une option populaire pour celles et ceux qui souhaitent se former à la traduction avec flexibilité. Ce guide vous présente la formation CNED, ses avantages, ses limites, et les alternatives possibles.
+          <p className="text-xl text-stone-700 mb-6 leading-relaxed">
+            Beaucoup de sites décrivent une « formation traducteur du CNED », avec licence, master et tarifs. Elle n&apos;existe pas : le CNED ne forme pas au métier de traducteur. Il propose en revanche des cours de langues et des préparations aux concours qui comportent de la traduction. Voici ce que le CNED offre réellement, et où se former à la traduction à distance.
           </p>
+          <AuthorBox updated="2026-12-04" />
         </div>
 
         <div className="prose max-w-none">
-          <h2>Qu'est-ce que le CNED ?</h2>
-          <p>
-            Le CNED (Centre National d'Enseignement à Distance) est un établissement public français sous tutelle du ministère de l'Éducation nationale. Il propose des formations à distance dans de nombreux domaines, y compris la traduction.
-          </p>
-          <p>
-            <strong>Avantages du CNED</strong> :
-          </p>
-          <ul>
-            <li>Reconnaissance officielle (établissement public)</li>
-            <li>Diplômes reconnus (même valeur qu'un diplôme universitaire classique)</li>
-            <li>Flexibilité (formation à distance, à votre rythme)</li>
-            <li>Accessibilité (pas besoin de se déplacer)</li>
-          </ul>
+          <div className="not-prose mb-10 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+            <p className="font-semibold text-stone-900 mb-2">L&apos;essentiel</p>
+            <ul className="space-y-1.5 text-stone-700 text-sm">
+              <li>Le CNED ne propose <strong>ni formation de traducteur, ni diplôme de traduction, ni licence LEA</strong>.</li>
+              <li>Il propose des <strong>cours de langues en ligne</strong> (jusqu&apos;au niveau C1) et des <strong>préparations au CAPES et à l&apos;agrégation</strong>, avec thème et version.</li>
+              <li>Pour un <strong>diplôme à distance</strong>, il faut passer par une université (licence LEA à distance, masters de traduction).</li>
+              <li>La profession n&apos;étant pas réglementée, on peut aussi devenir traducteur <strong>sans diplôme</strong>.</li>
+            </ul>
+          </div>
 
-          <h2>La formation traducteur CNED : présentation</h2>
-          
-          <h3>Niveaux proposés</h3>
+          <h2>Ce que le CNED propose réellement</h2>
           <p>
-            Le CNED propose généralement des formations en traduction aux niveaux licence et master. Les programmes couvrent :
-          </p>
-          <ul>
-            <li>Théorie de la traduction</li>
-            <li>Pratique de la traduction (différents types de textes)</li>
-            <li>Langues de travail</li>
-            <li>Spécialisations (juridique, technique, etc.)</li>
-            <li>Outils de traduction assistée (TAO)</li>
-            <li>Culture professionnelle</li>
-          </ul>
-
-          <h3>Modalités</h3>
-          <ul>
-            <li><strong>Formation à distance</strong> : cours en ligne, supports de cours</li>
-            <li><strong>Accompagnement</strong> : tuteurs, corrections, forum</li>
-            <li><strong>Examens</strong> : examens en présentiel dans des centres agréés</li>
-            <li><strong>Durée</strong> : 3-5 ans selon le niveau (licence, master)</li>
-          </ul>
-
-          <h2>Avantages de la formation CNED</h2>
-          <ul>
-            <li><strong>Reconnaissance</strong> : diplôme reconnu, établissement public</li>
-            <li><strong>Flexibilité</strong> : apprenez à votre rythme, depuis chez vous</li>
-            <li><strong>Accessibilité</strong> : accessible partout en France et à l'étranger</li>
-            <li><strong>Base solide</strong> : formation théorique et pratique complète</li>
-            <li><strong>Diplôme</strong> : obtention d'un diplôme universitaire</li>
-            <li><strong>Coût</strong> : généralement moins cher que certaines formations privées</li>
-          </ul>
-
-          <h2>Limites et inconvénients</h2>
-          <ul>
-            <li><strong>Durée</strong> : formation longue (3-5 ans)</li>
-            <li><strong>Autonomie requise</strong> : nécessite de la discipline et de l'organisation</li>
-            <li><strong>Moins de pratique immédiate</strong> : plus théorique que certaines formations privées</li>
-            <li><strong>Outils TAO</strong> : introduction aux outils, mais peut nécessiter un complément</li>
-            <li><strong>Réseau</strong> : moins d'opportunités de réseautage qu'en présentiel</li>
-            <li><strong>Stages</strong> : à organiser vous-même (non inclus dans la formation)</li>
-          </ul>
-
-          <h2>CNED traduction : avis et retours</h2>
-          <p>
-            Les avis sur la formation traducteur CNED sont généralement positifs concernant :
-          </p>
-          <ul>
-            <li>La qualité du contenu et des supports</li>
-            <li>La reconnaissance du diplôme</li>
-            <li>La flexibilité de la formation</li>
-          </ul>
-          <p>
-            Les points d'amélioration mentionnés :
-          </p>
-          <ul>
-            <li>Le besoin d'autonomie et de discipline</li>
-            <li>La nécessité de compléter par des stages</li>
-            <li>L'apprentissage des outils TAO à approfondir</li>
-          </ul>
-          <p>
-            <strong>Conseil</strong> : Consultez les avis récents sur les forums de traducteurs et les réseaux sociaux pour avoir une vision à jour.
+            Le CNED (Centre national d&apos;enseignement à distance) est un établissement public sous tutelle du ministère de l&apos;Éducation nationale. Nous avons vérifié son catalogue 2025 et ses pages en ligne : aucune formation n&apos;y porte sur le métier de traducteur. Ses cursus universitaires concernent la gestion, l&apos;administration publique, les sciences de l&apos;éducation, le notariat et le français langue étrangère. Côté langues, trois offres peuvent intéresser un futur traducteur.
           </p>
 
-          <h2>Alternatives à la formation CNED</h2>
-          
-          <h3>1. Formations universitaires en présentiel</h3>
+          <h3>Les cours de langues en ligne (#JeVeuxParler)</h3>
           <p>
-            Si vous pouvez vous déplacer, les formations universitaires en présentiel offrent plus d'interaction et de réseautage.
+            Anglais, allemand, espagnol, italien et français, du niveau A1 au C1, 100 % en ligne, avec un tutorat et des séances d&apos;oral en option. D&apos;après le catalogue 2025 : 159 € pour trois mois, 199 € pour six mois, 275 € pour un an (255 €, 405 € et 685 € avec les séances d&apos;oral). D&apos;autres langues (arabe, chinois, japonais, portugais, russe) sont proposées par modules.
           </p>
           <p>
-            <strong>Avantages</strong> : interaction, réseau, stages facilités
-          </p>
-          <p>
-            <strong>Inconvénients</strong> : nécessite de se déplacer, moins flexible
+            <strong>Pour un traducteur</strong> : utile pour entretenir une langue, mais il n&apos;y a ni traduction au programme, ni certification délivrée. Et le niveau visé s&apos;arrête au C1, quand un traducteur doit maîtriser sa langue source au plus haut niveau.
           </p>
 
-          <h3>2. Formations privées certifiantes</h3>
+          <h3>Les préparations aux concours de l&apos;enseignement</h3>
           <p>
-            Des organismes privés proposent des formations certifiantes, souvent plus pratiques et orientées métier.
+            Le CNED prépare au CAPES (839 € la préparation complète au concours externe, d&apos;après le catalogue 2025) et à l&apos;agrégation d&apos;anglais, d&apos;allemand ou d&apos;espagnol. Ces concours comportent des épreuves de <strong>thème et de version</strong>, et un module complémentaire « Anglais : entraînement à la traduction » est proposé avec ces préparations.
           </p>
           <p>
-            <strong>Avantages</strong> : pratique, outils TAO, durée plus courte
-          </p>
-          <p>
-            <strong>Inconvénients</strong> : coût variable, reconnaissance variable
+            <strong>Pour un traducteur</strong> : c&apos;est l&apos;offre du CNED la plus proche de la traduction, et un entraînement exigeant. Mais elle prépare à enseigner, pas à exercer : rien sur les outils de traduction assistée, les clients, les tarifs ou la spécialisation.
           </p>
 
-          <h3>3. Auto-formation avec stages</h3>
+          <h3>Les préparations aux certifications de langue</h3>
           <p>
-            Vous pouvez vous former par vous-même (lectures, ressources en ligne) et compléter par des stages.
-          </p>
-          <p>
-            <strong>Avantages</strong> : coût réduit, flexibilité totale
-          </p>
-          <p>
-            <strong>Inconvénients</strong> : nécessite beaucoup de discipline, pas de diplôme
+            TOEIC, Cambridge, Bright pour l&apos;allemand : ces certifications attestent d&apos;un niveau de langue. Elles peuvent rassurer un premier client, mais aucune agence ne recrute un traducteur sur cette seule base.
           </p>
 
-          <h3>4. Formations spécialisées par domaine</h3>
+          <h2>Où se former à la traduction à distance</h2>
+
+          <h3>Une licence LEA à distance, par une université</h3>
           <p>
-            Des formations ciblent des domaines spécifiques : traduction juridique, médicale, technique.
-          </p>
-          <p>
-            <strong>Avantages</strong> : spécialisation, pratique ciblée
-          </p>
-          <p>
-            <strong>Inconvénients</strong> : nécessite une base préalable, coût
+            La licence LEA (langues étrangères appliquées) est la porte d&apos;entrée classique vers les masters de traduction. Plusieurs universités la proposent en enseignement à distance — par exemple Strasbourg, Paris Nanterre ou Rouen. C&apos;est probablement ce que cherchent la plupart des personnes qui tapent « CNED traduction » : un diplôme public, à distance, à coût universitaire.
           </p>
 
-          <h2>Comment choisir entre CNED et alternatives</h2>
-          
-          <h3>Choisir le CNED si :</h3>
-          <ul>
-            <li>Vous avez besoin d'un diplôme reconnu</li>
-            <li>Vous préférez la flexibilité de la formation à distance</li>
-            <li>Vous avez le temps (3-5 ans)</li>
-            <li>Vous êtes autonome et discipliné</li>
-            <li>Vous voulez une base théorique solide</li>
-          </ul>
-
-          <h3>Choisir une alternative si :</h3>
-          <ul>
-            <li>Vous voulez une formation plus courte</li>
-            <li>Vous préférez plus de pratique immédiate</li>
-            <li>Vous avez besoin d'un réseau professionnel rapidement</li>
-            <li>Vous voulez vous spécialiser rapidement</li>
-            <li>Le coût est un facteur déterminant</li>
-          </ul>
-
-          <h2>Se former sans diplôme : est-ce possible ?</h2>
+          <h3>Un master professionnel de traduction</h3>
           <p>
-            Oui. La profession n&apos;est pas réglementée, et la norme ISO 17100 que suivent les agences reconnaît deux voies sans diplôme de traduction — notre guide{' '}
+            Les agences recrutent volontiers au niveau master. Les formations reconnues sont recensées par l&apos;AFFUMT (Association française des formations universitaires aux métiers de la traduction) et par le réseau européen EMT (European Master&apos;s in Translation). Vérifiez auprès de chaque master si un parcours à distance ou en alternance existe. Notre page sur{' '}
+            <Link href="/formation-traduction-en-ligne" className="link-internal">la formation en traduction en ligne</Link>{' '}
+            compare les types de formations à distance.
+          </p>
+
+          <h3>Les formations courtes, une fois en activité</h3>
+          <p>
+            Pour un traducteur déjà installé, la formation continue passe surtout par des sessions courtes : outils de traduction, post-édition, spécialisation, prospection. SFT Services, l&apos;organisme de formation de la Société française des traducteurs, en propose à distance ; pour un traducteur en libéral, elles peuvent être prises en charge par le FIF PL.
+          </p>
+
+          <h2>Et sans diplôme ?</h2>
+          <p>
+            C&apos;est possible. La profession n&apos;est pas réglementée, et la norme ISO 17100 que suivent les agences reconnaît deux voies sans diplôme de traduction : un diplôme dans un autre domaine avec deux ans d&apos;expérience à temps plein, ou cinq ans d&apos;expérience professionnelle à temps plein. Notre guide{' '}
             <Link href="/devenir-traducteur-sans-diplome" className="link-internal">devenir traducteur sans diplôme</Link>{' '}
-            les détaille. En résumé :
-          </p>
-          <ul>
-            <li><strong>Compétences linguistiques</strong> : vous devez avoir un excellent niveau dans au moins 2 langues</li>
-            <li><strong>Auto-formation</strong> : formez-vous par vous-même (lectures, ressources, pratique)</li>
-            <li><strong>Stages</strong> : réalisez des stages pour acquérir de l'expérience</li>
-            <li><strong>Projets</strong> : commencez par des projets bénévoles ou petits projets</li>
-            <li><strong>Réseau</strong> : intégrez des réseaux professionnels</li>
-            <li><strong>Certifications</strong> : passez des certifications professionnelles si possible</li>
-          </ul>
-          <p>
-            <strong>Note</strong> : Sans diplôme, vous devrez prouver vos compétences par votre expérience et votre portfolio. Certains clients ou agences exigent un diplôme.
+            détaille ces seuils et comment les atteindre.
           </p>
 
-          <h2>Parcours pour devenir traducteur</h2>
-          <p>
-            Voici différents parcours possibles pour devenir traducteur :
-          </p>
-          
-          <h3>Parcours classique (avec diplôme)</h3>
-          <ol>
-            <li>Formation universitaire (CNED, université) : 3-5 ans</li>
-            <li>Stages en agence ou chez des traducteurs</li>
-            <li>Spécialisation dans un domaine</li>
-            <li>Début d'activité freelance ou salarié</li>
-          </ol>
-
-          <h3>Parcours accéléré</h3>
-          <ol>
-            <li>Formation certifiante privée : 6 mois - 2 ans</li>
-            <li>Stages et projets pratiques</li>
-            <li>Spécialisation rapide</li>
-            <li>Début d'activité</li>
-          </ol>
-
-          <h3>Parcours autodidacte</h3>
-          <ol>
-            <li>Auto-formation (lectures, ressources, pratique)</li>
-            <li>Stages bénévoles ou petits projets</li>
-            <li>Certifications professionnelles (si possible)</li>
-            <li>Construction d'un portfolio</li>
-            <li>Début d'activité progressive</li>
-          </ol>
-
-          <h2>Erreurs fréquentes à éviter</h2>
+          <h2>Quel parcours choisir</h2>
           <ul>
-            <li><strong>Choisir uniquement sur la réputation</strong> : comparez les formations selon vos besoins</li>
-            <li><strong>Ignorer les alternatives</strong> : explorez toutes les options avant de décider</li>
-            <li><strong>Oublier les stages</strong> : complétez toujours par de l'expérience pratique</li>
-            <li><strong>Ne pas vérifier les prérequis</strong> : assurez-vous d'avoir le niveau requis</li>
-            <li><strong>Choisir trop vite</strong> : prenez le temps de comparer</li>
-            <li><strong>Oublier les outils TAO</strong> : apprenez les outils même si la formation ne les couvre pas en détail</li>
-          </ul>
-
-          <h2>Checklist : choisir sa formation</h2>
-          <ul>
-            <li>✓ Définir vos objectifs (diplôme, spécialisation, pratique)</li>
-            <li>✓ Évaluer votre niveau linguistique</li>
-            <li>✓ Déterminer votre budget et disponibilité</li>
-            <li>✓ Comparer CNED et alternatives</li>
-            <li>✓ Vérifier les programmes et contenus</li>
-            <li>✓ Consulter les avis récents</li>
-            <li>✓ Vérifier les prérequis</li>
-            <li>✓ Comparer les coûts et financements possibles</li>
-            <li>✓ Vérifier l'inclusion des outils TAO</li>
-            <li>✓ Planifier les stages et l'expérience pratique</li>
+            <li><strong>Vous partez de zéro et visez un diplôme</strong> : licence LEA (à distance si besoin), puis master de traduction.</li>
+            <li><strong>Vous avez déjà un diplôme dans un autre domaine</strong> (droit, médecine, ingénierie) : capitalisez dessus, c&apos;est une spécialisation toute trouvée. Voir{' '}
+              <Link href="/se-former/choisir-specialisation" className="link-internal">choisir sa spécialisation</Link>.</li>
+            <li><strong>Vous visez l&apos;enseignement des langues</strong> : là, la préparation CNED au CAPES ou à l&apos;agrégation a tout son sens.</li>
+            <li><strong>Vous êtes déjà traducteur</strong> : formations courtes ciblées sur vos outils, votre spécialité ou votre prospection.</li>
           </ul>
 
           <h2>FAQ</h2>
@@ -283,13 +136,31 @@ export default function FormationTraducteurCNED() {
             </div>
           ))}
 
+          <div className="not-prose mt-12 rounded-2xl border border-stone-200 bg-stone-50 p-6">
+            <p className="font-semibold text-stone-900 mb-2">Sources</p>
+            <ul className="space-y-1.5 text-sm text-stone-600">
+              <li>
+                <a href="https://www.cned.fr/cursus-universitaires" className="link-internal" target="_blank" rel="noopener noreferrer">CNED — cursus universitaires</a>
+              </li>
+              <li>
+                <a href="https://www.cned.fr/langues" className="link-internal" target="_blank" rel="noopener noreferrer">CNED — langues</a>
+              </li>
+              <li>
+                <a href="https://www.cned.fr/concours-enseignants/capes-d-anglais" className="link-internal" target="_blank" rel="noopener noreferrer">CNED — préparation au CAPES d&apos;anglais</a>
+              </li>
+            </ul>
+            <p className="mt-4 text-sm text-stone-500">
+              Vérifié le 4 décembre 2026 sur le catalogue 2025 du CNED. Les tarifs de la campagne 2026-2027 ne sont visibles qu&apos;après connexion à son site.
+            </p>
+          </div>
+
           <div className="mt-12 pt-8 border-t border-stone-200">
             <h2>Pour aller plus loin</h2>
             <p>
-              Pour approfondir votre formation, consultez nos guides sur{' '}
+              Consultez nos guides sur{' '}
               <Link href="/formation-traduction-en-ligne" className="link-internal">les formations en ligne</Link>,{' '}
               <Link href="/se-former/formations-possibles" className="link-internal">les formations possibles</Link>, et{' '}
-              <Link href="/se-former/choisir-specialisation" className="link-internal">le choix de spécialisation</Link>.
+              <Link href="/se-former/competences-cles" className="link-internal">les compétences clés</Link>.
             </p>
             <p>
               Si vous visez la traduction officielle, sachez qu&apos;aucun diplôme n&apos;est requis pour{' '}
@@ -302,5 +173,3 @@ export default function FormationTraducteurCNED() {
     </>
   )
 }
-
-

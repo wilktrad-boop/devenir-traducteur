@@ -84,7 +84,7 @@ export default function DevisTraduction() {
 
           <h3>Informations sur le devis</h3>
           <ul>
-            <li>Numéro de devis unique (ex: DEV-2024-001)</li>
+            <li>Numéro de devis unique (ex: DEV-2027-001)</li>
             <li>Date d'émission</li>
             <li>Date de validité (généralement 30 jours)</li>
           </ul>
@@ -162,7 +162,11 @@ export default function DevisTraduction() {
 
           <h3>Étape 4 : Ajouter les clauses</h3>
           <p>
-            Incluez les clauses essentielles mentionnées ci-dessus. Vous pouvez créer un modèle de devis avec ces clauses pour gagner du temps.
+            Incluez les clauses essentielles mentionnées ci-dessus. Vous pouvez créer un modèle de devis avec ces clauses pour gagner du temps, et renvoyer vers vos conditions générales : le{' '}
+            <a href="https://www.outils-traduction.fr/outils-organisation-seo/modele-cgv-traducteur/" className="link-internal" target="_blank" rel="noopener">
+              modèle de CGV pour traducteur freelance
+            </a>{' '}
+            d&apos;outils-traduction.fr couvre le paiement, les révisions, la propriété intellectuelle et l&apos;annulation.
           </p>
 
           <h3>Étape 5 : Vérifier et envoyer</h3>
@@ -173,9 +177,9 @@ export default function DevisTraduction() {
           <h2>Exemple de devis de traduction</h2>
           
           <div className="bg-stone-50 p-6 rounded-lg border border-stone-200 my-6">
-            <h4 className="font-semibold mb-4">DEVIS N° DEV-2024-001</h4>
-            <p className="mb-2"><strong>Date d'émission :</strong> 15 janvier 2024</p>
-            <p className="mb-2"><strong>Date de validité :</strong> 15 février 2024</p>
+            <h4 className="font-semibold mb-4">DEVIS N° DEV-2027-001</h4>
+            <p className="mb-2"><strong>Date d&apos;émission :</strong> 15 janvier 2027</p>
+            <p className="mb-2"><strong>Date de validité :</strong> 15 février 2027</p>
             <p className="mb-4"><strong>Client :</strong> [Nom du client]</p>
             
             <h4 className="font-semibold mb-2">PRESTATION</h4>
@@ -196,9 +200,10 @@ export default function DevisTraduction() {
               <li>TVA (20%) : 120,00€</li>
               <li><strong>Montant TTC : 720,00€</strong></li>
             </ul>
+            <p className="mb-4 text-sm italic">En micro-entreprise sous le seuil de franchise, pas de TVA : le montant HT est le montant dû, avec la mention « TVA non applicable, art. 293 B du CGI ».</p>
             
             <h4 className="font-semibold mb-2">CONDITIONS DE PAIEMENT</h4>
-            <p className="mb-4">Paiement par virement bancaire, 30 jours fin de mois suivant la date de facturation.</p>
+            <p className="mb-4">Paiement par virement bancaire à 30 jours à compter de la date de facture. Pénalités de retard au taux de [X] % et indemnité forfaitaire de 40 € pour frais de recouvrement (clients professionnels).</p>
             
             <h4 className="font-semibold mb-2">CONDITIONS GÉNÉRALES</h4>
             <p className="text-sm">[Renvoi vers vos conditions générales ou clauses essentielles]</p>
