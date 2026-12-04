@@ -64,6 +64,11 @@ export default function Rentabilite() {
           Pour améliorer votre productivité, maîtrisez bien les <Link href="/se-former/outils-traducteur" className="link-internal">outils du traducteur</Link> 
           {' '}et continuez à développer vos <Link href="/se-former/competences-cles" className="link-internal">compétences</Link>.
         </p>
+        <p>
+          La post-édition de traduction automatique change ce calcul : le tarif au mot baisse, la vitesse doit compenser. Avant d&apos;accepter un projet, comparez les deux taux horaires avec le{' '}
+          <a href="https://www.outils-traduction.fr/outils/calculateur-rentabilite-post-edition/" className="link-internal" target="_blank" rel="noopener">calculateur de rentabilité de la post-édition</a>, et lisez notre méthode pour{' '}
+          <Link href="/blog/post-edition-traduction-automatique-rentable" className="link-internal">savoir si un projet de post-édition est rentable</Link>.
+        </p>
 
         <h2>Optimiser votre rentabilité</h2>
         <p>

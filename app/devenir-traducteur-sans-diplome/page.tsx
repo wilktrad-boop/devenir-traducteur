@@ -207,7 +207,7 @@ export default function DevenirTraducteurSansDiplome() {
             <Link href="/tarif-traducteur" className="link-internal">le tarif du traducteur</Link>{' '}
             et sur{' '}
             <Link href="/developper-son-activite/rentabilite" className="link-internal">la rentabilité</Link>. Le{' '}
-            <a href="https://outils-traduction.fr/calculateur-tarif-traduction/" className="link-internal" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.outils-traduction.fr/calculateur-tarif-traduction/" className="link-internal" target="_blank" rel="noopener noreferrer">
               calculateur de tarif de traduction
             </a>{' '}
             permet de partir de votre objectif de revenu plutôt que du prix du marché.
@@ -223,7 +223,7 @@ export default function DevenirTraducteurSansDiplome() {
             <li><strong>Visez les clients directs</strong> et les agences qui font passer un test. Ignorez celles qui filtrent au CV.</li>
             <li><strong>Documentez tout, dès la première mission</strong> : volumes, clients, factures, dates.</li>
             <li><strong>Équipez-vous</strong> comme un professionnel — les{' '}
-              <a href="https://outils-traduction.fr/outils-tao/" className="link-internal" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.outils-traduction.fr/outils-tao/" className="link-internal" target="_blank" rel="noopener noreferrer">
                 outils de TAO
               </a>{' '}
               ne s&apos;improvisent pas et les agences les exigent.
@@ -257,7 +257,7 @@ export default function DevenirTraducteurSansDiplome() {
             <p className="font-semibold text-stone-900 mb-2">Sources</p>
             <ul className="space-y-1.5 text-sm text-stone-600">
               <li>
-                <a href="https://www.sft.fr/fr/la-sft-et-vous/se-former-aux-metiers/formation-initiale-1404" className="link-internal" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.sft.fr/la-sft-et-vous/se-former-aux-metiers/formation-initiale-1404" className="link-internal" target="_blank" rel="noopener noreferrer">
                   SFT — Formation initiale
                 </a>{' '}
                 : profession non réglementée, exigences du marché des agences

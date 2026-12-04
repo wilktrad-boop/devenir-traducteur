@@ -137,6 +137,11 @@ export default function TarifTraducteur() {
           <p>
             <strong>Exemple</strong> : Si vous visez 3000€ net par mois, avez 500€ de coûts, travaillez 20 jours par mois et traduisez 2000 mots/jour : (3000 + 500) ÷ (20 × 2000) = 0,0875€ par mot. Votre tarif minimum serait donc d'environ 0,09€ par mot.
           </p>
+          <p>
+            Attention : en micro-entreprise, vos cotisations sociales se calculent sur le chiffre d&apos;affaires. Elles doivent entrer dans vos coûts, sinon votre « net » n&apos;en est pas un. Le{' '}
+            <a href="https://www.outils-traduction.fr/calculateur-tarif-traduction/" className="link-internal" target="_blank" rel="noopener">calculateur de tarif de traduction</a>{' '}
+            fait ce calcul en partant de votre objectif de revenu.
+          </p>
 
           <h3>Étape 5 : Comparer avec le marché</h3>
           <p>

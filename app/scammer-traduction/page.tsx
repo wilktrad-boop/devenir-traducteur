@@ -154,6 +154,11 @@ export default function ScammerTraduction() {
             <li><strong>Vérifier les références</strong> : demander des références ou des exemples de projets précédents</li>
             <li><strong>Ne pas fournir d'échantillons gratuits</strong> : montrez des travaux déjà publiés si nécessaire</li>
           </ul>
+          <p>
+            Pour objectiver votre jugement, l&apos;outil gratuit{' '}
+            <a href="https://www.outils-traduction.fr/outils/evaluer-client-traduction/" className="link-internal" target="_blank" rel="noopener">évaluer un client de traduction</a>{' '}
+            note un client sur six critères, dont les délais de paiement et la clarté des briefs.
+          </p>
 
           <h3>Pendant le projet</h3>
           <ul>

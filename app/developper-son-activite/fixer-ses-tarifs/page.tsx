@@ -108,7 +108,8 @@ export default function FixerSesTarifs() {
         </ol>
         <p>
           Pour approfondir ces calculs, consultez notre page sur la 
-          {' '}<Link href="/developper-son-activite/rentabilite" className="link-internal">rentabilité de votre activité</Link>.
+          {' '}<Link href="/developper-son-activite/rentabilite" className="link-internal">rentabilité de votre activité</Link>, ou faites le calcul directement avec le{' '}
+          <a href="https://www.outils-traduction.fr/calculateur-tarif-traduction/" className="link-internal" target="_blank" rel="noopener">calculateur de tarif de traduction</a>.
         </p>
 
         <h2>Évoluer dans le temps</h2>

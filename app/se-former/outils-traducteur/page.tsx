@@ -47,6 +47,13 @@ export default function OutilsTraducteur() {
           Les principaux outils TAO offrent des fonctionnalités similaires : segmentation des textes, 
           gestion des mémoires de traduction, bases terminologiques, contrôle qualité intégré.
         </p>
+        <p>
+          Trados Studio, memoQ, Phrase, Smartcat ou OmegaT (gratuit) : le{' '}
+          <a href="https://www.outils-traduction.fr/outils-tao/" className="link-internal" target="_blank" rel="noopener">comparatif des outils de TAO</a>{' '}
+          d&apos;outils-traduction.fr présente chacun en détail, et un{' '}
+          <a href="https://www.outils-traduction.fr/outils/quiz-cat-tool/" className="link-internal" target="_blank" rel="noopener">quiz</a>{' '}
+          vous oriente selon votre profil.
+        </p>
 
         <h2>Dictionnaires et ressources linguistiques</h2>
         <p>
@@ -107,6 +114,10 @@ export default function OutilsTraducteur() {
           <li>Vérification du formatage</li>
           <li>Relecture systématique</li>
         </ul>
+        <p>
+          Des outils dédiés automatisent une partie de ces vérifications : Xbench ou Verifika pour la cohérence et les chiffres, Antidote pour la langue française. Voir notre page sur les{' '}
+          <a href="https://www.outils-traduction.fr/outils-qualite-terminologie/" className="link-internal" target="_blank" rel="noopener">outils de qualité et de terminologie</a>.
+        </p>
 
         <h2>Choisir ses outils</h2>
         <p>

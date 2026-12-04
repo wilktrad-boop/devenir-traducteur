@@ -70,8 +70,15 @@ export default function OrganisationGestion() {
           <li><strong>Relances</strong> : mettez en place un système de relance pour les factures 
           impayées</li>
           <li><strong>Conditions de paiement</strong> : définissez clairement vos conditions 
-          (délai, modalités)</li>
+          (délai, modalités) et maîtrisez le <Link href="/calcul-echeance-facture" className="link-internal">calcul des échéances</Link></li>
         </ul>
+        <p>
+          La facturation électronique devient obligatoire pour toutes les entreprises françaises, micro-entreprises comprises : notre guide sur{' '}
+          <a href="https://www.outils-traduction.fr/outils-organisation-seo/facturation-electronique/" className="link-internal" target="_blank" rel="noopener">la facturation électronique pour les traducteurs</a>{' '}
+          résume le calendrier, et la sélection de{' '}
+          <a href="https://www.outils-traduction.fr/outils-organisation-seo/logiciels-gestion-traducteur/" className="link-internal" target="_blank" rel="noopener">logiciels de gestion pour traducteurs</a>{' '}
+          compare les outils qui la gèrent.
+        </p>
 
         <h3>Gestion financière</h3>
         <ul>
