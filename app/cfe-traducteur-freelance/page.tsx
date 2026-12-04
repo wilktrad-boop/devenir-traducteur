@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
+import AuthorBox from '@/components/AuthorBox'
 import { getPageMetadata } from '@/lib/keyword-map'
 import { FAQSchemaScript } from '@/lib/faq-schema'
 import { FAQItem } from '@/lib/types'
@@ -17,24 +18,31 @@ export const metadata: Metadata = {
 const faqItems: FAQItem[] = [
   {
     question: 'Quand dois-je payer la CFE en tant que traducteur freelance ?',
-    answer: 'La CFE est due chaque année, généralement entre le 1er janvier et le 15 mai. La date exacte dépend de votre département. Vous recevrez un avis d\'imposition de l\'administration fiscale avec la date limite de paiement. Pour les nouveaux créateurs d\'entreprise, la première CFE est due l\'année suivant la création.',
+    answer: 'Au plus tard le 15 décembre de chaque année. L\'avis n\'est plus envoyé par courrier : il est mis en ligne en novembre dans votre espace professionnel sur impots.gouv.fr. Un acompte en juin n\'est demandé que si la CFE de l\'année précédente dépassait 3 000 €, ce qui ne concerne pas un traducteur indépendant classique.',
   },
   {
-    question: 'Suis-je exonéré de CFE en tant qu\'auto-entrepreneur traducteur ?',
-    answer: 'Oui, les auto-entrepreneurs (micro-entrepreneurs) sont exonérés de CFE pendant les 3 premières années d\'activité si leur chiffre d\'affaires annuel est inférieur à 5 000€. Au-delà de ce seuil ou après 3 ans, la CFE devient due, mais son montant est généralement faible pour les micro-entreprises.',
+    question: 'Paie-t-on la CFE la première année d\'activité ?',
+    answer: 'Non. L\'année de création, l\'entreprise est exonérée de CFE. L\'année suivante, la base d\'imposition est réduite de moitié. Il faut en revanche déposer la déclaration initiale 1447-C-SD avant le 31 décembre de l\'année de création, même si l\'on est exonéré.',
   },
   {
-    question: 'Comment est calculé le montant de la CFE pour un traducteur ?',
-    answer: 'Le calcul de la CFE est complexe et varie selon votre département et votre commune. Il prend en compte la valeur locative de vos locaux professionnels (ou une base forfaitaire si vous travaillez à domicile), multipliée par un taux voté par votre commune. Pour un traducteur travaillant à domicile, la CFE est généralement faible (souvent moins de 200€ par an).',
+    question: 'Un traducteur en micro-entreprise est-il exonéré de CFE ?',
+    answer: 'Pas en tant que tel. La micro-entreprise ne dispense pas de CFE. En revanche, tout redevable de la cotisation minimum dont le chiffre d\'affaires (celui de l\'année N-2) ne dépasse pas 5 000 € est exonéré de cette cotisation minimum, sans limite de durée. Cela vaut pour tous les statuts, pas seulement la micro-entreprise.',
   },
   {
-    question: 'Dois-je payer la CFE si je travaille à domicile ?',
-    answer: 'Oui, même si vous travaillez à domicile, vous devez payer la CFE si vous êtes en entreprise individuelle ou société (hors micro-entreprise exonérée). Cependant, la base de calcul est généralement réduite pour un travail à domicile, ce qui donne un montant de CFE plus faible.',
+    question: 'Combien coûte la CFE pour un traducteur qui travaille à domicile ?',
+    answer: 'Sans local professionnel, la CFE est calculée sur la base minimum fixée par votre commune, multipliée par le taux voté localement. Pour 2026, la base minimum est comprise entre 250 et 597 € pour un chiffre d\'affaires jusqu\'à 10 000 €, et entre 250 et 1 194 € jusqu\'à 32 600 €. Le montant à payer dépend donc beaucoup de la commune : seul votre avis donne le chiffre exact.',
   },
   {
-    question: 'Comment anticiper le montant de ma CFE pour budgétiser mes charges ?',
-    answer: 'Pour anticiper votre CFE, contactez votre service des impôts des entreprises (SIE) ou consultez le site impots.gouv.fr. Vous pouvez aussi vous baser sur les montants moyens pour votre secteur (généralement 100-300€ par an pour un traducteur à domicile). La CFE est due même si vous n\'avez pas d\'activité ou si vous réalisez des pertes.',
+    question: 'Les traducteurs littéraires paient-ils la CFE ?',
+    answer: 'Les auteurs de traductions d\'œuvres, affiliés au régime des artistes-auteurs et rémunérés en droits d\'auteur, peuvent être exonérés pour cette activité (article 1460 du CGI). L\'exonération ne s\'applique pas aux traductions techniques ou commerciales, ni au travail pour des agences.',
   },
+]
+
+const bareme = [
+  { ca: "Jusqu'à 10 000 €", base: '250 à 597 €' },
+  { ca: '10 001 à 32 600 €', base: '250 à 1 194 €' },
+  { ca: '32 601 à 100 000 €', base: '250 à 2 509 €' },
+  { ca: '100 001 à 250 000 €', base: '250 à 4 183 €' },
 ]
 
 export default function CFETraducteurFreelance() {
@@ -54,209 +62,140 @@ export default function CFETraducteurFreelance() {
           </h1>
 
           <p className="text-xl text-stone-700 mb-8 leading-relaxed">
-            La CFE (Cotisation Foncière des Entreprises) est une taxe due par les entreprises, y compris les traducteurs freelances. Comprendre son fonctionnement, son calcul et ses exonérations vous permet d'anticiper cette charge et de mieux gérer votre trésorerie. Ce guide vous explique tout ce qu'il faut savoir sur la CFE.
+            La cotisation foncière des entreprises (CFE) surprend chaque année des traducteurs installés à domicile, qui pensaient ne pas être concernés. Voici qui la paie, quand, combien, et dans quels cas on en est exonéré — avec les règles en vigueur pour 2026.
           </p>
+          <AuthorBox updated="2026-12-04" />
         </div>
 
         <div className="prose max-w-none">
-          <h2>Qu'est-ce que la CFE ?</h2>
+          <div className="not-prose mb-10 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+            <p className="font-semibold text-stone-900 mb-2">L&apos;essentiel</p>
+            <ul className="space-y-1.5 text-stone-700 text-sm">
+              <li>Échéance : <strong>15 décembre</strong>. L&apos;avis est uniquement en ligne, dans votre espace professionnel.</li>
+              <li><strong>Année de création exonérée</strong>, base réduite de moitié l&apos;année suivante.</li>
+              <li>Chiffre d&apos;affaires de N-2 <strong>≤ 5 000 €</strong> : exonération de la cotisation minimum, quel que soit le statut.</li>
+              <li>À domicile, la CFE est calculée sur la <strong>base minimum</strong> de la commune.</li>
+              <li>Pas d&apos;exonération propre aux traducteurs, sauf les <strong>traducteurs littéraires</strong> payés en droits d&apos;auteur.</li>
+            </ul>
+          </div>
+
+          <h2>Qu&apos;est-ce que la CFE ?</h2>
           <p>
-            La CFE (Cotisation Foncière des Entreprises) est une taxe locale due par toutes les entreprises, quel que soit leur statut (entreprise individuelle, société, auto-entrepreneur sous conditions). Elle remplace l'ancienne taxe professionnelle depuis 2010.
-          </p>
-          <p>
-            La CFE est due même si votre entreprise ne réalise pas de bénéfices ou est en perte. C'est une taxe forfaitaire basée sur la valeur locative de vos locaux professionnels.
+            La CFE est un impôt local dû par les entreprises et les indépendants qui exercent une activité professionnelle non salariée, au 1er janvier de l&apos;année. Elle a remplacé la taxe professionnelle en 2010. Elle est due même si vous ne faites pas de bénéfice : elle ne dépend pas de votre résultat, mais de la valeur locative de vos locaux ou, à défaut, d&apos;une base minimum fixée par la commune.
           </p>
 
-          <h2>Qui doit payer la CFE ?</h2>
-          
-          <h3>Entreprises concernées</h3>
+          <h2>Qui la paie ?</h2>
+          <p>
+            Tout traducteur indépendant, quel que soit son statut : micro-entreprise, entreprise individuelle au réel, EURL, SASU. La micro-entreprise <strong>n&apos;exonère pas</strong> de CFE — c&apos;est la confusion la plus répandue, entretenue par de nombreux sites.
+          </p>
+          <p>
+            La seule exonération liée au métier concerne les <strong>auteurs de traductions d&apos;œuvres</strong> (article 1460 du Code général des impôts) : un traducteur littéraire affilié au régime des artistes-auteurs et payé en droits d&apos;auteur peut être exonéré pour cette activité. La doctrine fiscale exclut explicitement les traductions techniques et commerciales (brochures, catalogues, dépliants). Un traducteur qui travaille pour des agences ou des entreprises paie donc la CFE normalement.
+          </p>
+
+          <h2>Les cas où vous ne payez pas (ou moins)</h2>
+
+          <h3>L&apos;année de création</h3>
+          <p>
+            L&apos;entreprise est exonérée de CFE pour l&apos;année de sa création. L&apos;année suivante, la base d&apos;imposition est <strong>réduite de 50 %</strong>. Exemple : installé en juin 2026, vous ne payez rien en 2026 et une CFE réduite de moitié en décembre 2027.
+          </p>
+          <p>
+            Attention, l&apos;exonération ne dispense pas de la déclaration : la <strong>déclaration initiale 1447-C-SD</strong> doit être déposée auprès de votre service des impôts des entreprises avant le 31 décembre de l&apos;année de création.
+          </p>
+
+          <h3>Un chiffre d&apos;affaires jusqu&apos;à 5 000 €</h3>
+          <p>
+            Depuis 2019, tout redevable de la cotisation minimum dont le chiffre d&apos;affaires ne dépasse pas <strong>5 000 €</strong> en est exonéré. Ce n&apos;est ni limité à trois ans ni réservé aux micro-entrepreneurs, contrairement à ce qu&apos;on lit souvent. Le chiffre d&apos;affaires retenu est celui de l&apos;année N-2 (ramené à douze mois si l&apos;entreprise a été créée en cours d&apos;année).
+          </p>
+          <p>
+            Concrètement, un traducteur qui démarre doucement, ou qui traduit en complément d&apos;un salaire, peut ne jamais payer de CFE tant qu&apos;il reste sous ce seuil.
+          </p>
+
+          <h2>Comment est calculé le montant</h2>
+          <p>
+            <strong>CFE = base d&apos;imposition × taux voté par la commune (ou l&apos;intercommunalité)</strong>
+          </p>
+          <p>
+            Si vous disposez d&apos;un local professionnel, la base est sa valeur locative. Si vous travaillez à domicile, ce qui est le cas de la plupart des traducteurs, c&apos;est la <strong>base minimum</strong> qui s&apos;applique. Chaque commune la fixe dans une fourchette qui dépend de votre chiffre d&apos;affaires de N-2. Barème 2026 :
+          </p>
+          <div className="overflow-x-auto my-6">
+            <table className="min-w-full border border-stone-300">
+              <thead className="bg-stone-100">
+                <tr>
+                  <th className="border border-stone-300 px-4 py-2 text-left">Chiffre d&apos;affaires HT de N-2</th>
+                  <th className="border border-stone-300 px-4 py-2 text-left">Base minimum (fixée par la commune)</th>
+                </tr>
+              </thead>
+              <tbody>
+                {bareme.map((b) => (
+                  <tr key={b.ca}>
+                    <td className="border border-stone-300 px-4 py-2">{b.ca}</td>
+                    <td className="border border-stone-300 px-4 py-2">{b.base}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Ces montants sont des <strong>bases</strong>, pas la somme à payer : on leur applique ensuite le taux local, qui varie fortement d&apos;une commune à l&apos;autre. Deux traducteurs au même chiffre d&apos;affaires peuvent ainsi payer du simple au triple selon leur adresse. Seul votre avis d&apos;imposition donne le chiffre exact ; pour budgéter, partez du montant de l&apos;année précédente ou demandez une estimation à votre service des impôts des entreprises.
+          </p>
+
+          <h2>Quand et comment payer</h2>
           <ul>
-            <li><strong>Entreprises individuelles</strong> : toutes les entreprises individuelles doivent payer la CFE</li>
-            <li><strong>Sociétés</strong> : EURL, SARL, SAS, etc.</li>
-            <li><strong>Auto-entrepreneurs (micro-entrepreneurs)</strong> : sous certaines conditions (voir exonérations)</li>
-          </ul>
-
-          <h3>Entreprises exonérées</h3>
-          <ul>
-            <li><strong>Auto-entrepreneurs</strong> : exonérés pendant les 3 premières années si CA &lt; 5 000€/an</li>
-            <li><strong>Entreprises nouvellement créées</strong> : exonération possible la première année selon les communes</li>
-            <li><strong>Certaines activités spécifiques</strong> : selon la législation en vigueur</li>
-          </ul>
-
-          <h2>Comment est calculée la CFE ?</h2>
-          
-          <h3>Base de calcul</h3>
-          <p>
-            La CFE est calculée sur la base de la valeur locative de vos locaux professionnels :
-          </p>
-          <ul>
-            <li><strong>Si vous travaillez dans des locaux professionnels</strong> : valeur locative réelle des locaux</li>
-            <li><strong>Si vous travaillez à domicile</strong> : base forfaitaire (généralement faible, souvent moins de 1 000€)</li>
-            <li><strong>Si vous n'avez pas de locaux</strong> : base minimale forfaitaire</li>
-          </ul>
-
-          <h3>Formule de calcul</h3>
-          <p>
-            <strong>CFE = Valeur locative × Taux voté par la commune</strong>
-          </p>
-          <p>
-            Le taux varie selon votre commune et peut être consulté sur le site de votre mairie ou des impôts.
-          </p>
-
-          <h3>Montant minimum</h3>
-          <p>
-            Il existe un montant minimum de CFE, généralement autour de 200€ par an, même si le calcul donne un montant inférieur.
-          </p>
-
-          <h2>CFE pour traducteur à domicile</h2>
-          <p>
-            Si vous travaillez à domicile (ce qui est le cas de nombreux traducteurs freelances), la base de calcul de la CFE est généralement réduite :
-          </p>
-          <ul>
-            <li>Base forfaitaire faible (souvent moins de 1 000€)</li>
-            <li>CFE généralement entre 100€ et 300€ par an</li>
-            <li>Montant variable selon votre commune</li>
-          </ul>
-          <p>
-            <strong>Important</strong> : même à domicile, vous devez déclarer votre activité et payer la CFE si vous n'êtes pas exonéré.
-          </p>
-
-          <h2>Exonérations de CFE pour traducteurs</h2>
-          
-          <h3>Exonération auto-entrepreneur</h3>
-          <p>
-            Les auto-entrepreneurs (micro-entrepreneurs) sont exonérés de CFE pendant les 3 premières années d'activité si leur chiffre d'affaires annuel est inférieur à 5 000€.
-          </p>
-          <p>
-            <strong>Conditions</strong> :
-          </p>
-          <ul>
-            <li>Statut auto-entrepreneur (micro-entreprise)</li>
-            <li>Chiffre d'affaires annuel &lt; 5 000€</li>
-            <li>Pendant les 3 premières années d'activité</li>
-          </ul>
-
-          <h3>Exonération première année</h3>
-          <p>
-            Certaines communes accordent une exonération de CFE pour la première année d'activité. Renseignez-vous auprès de votre mairie ou du service des impôts.
-          </p>
-
-          <h3>Exonération en cas de faibles revenus</h3>
-          <p>
-            Si votre valeur locative est très faible, vous pouvez être exonéré. Le seuil varie selon les communes.
-          </p>
-
-          <h2>Quand payer la CFE ?</h2>
-          
-          <h3>Échéance annuelle</h3>
-          <p>
-            La CFE est due chaque année, généralement entre le 1er janvier et le 15 mai. La date exacte dépend de votre département.
-          </p>
-
-          <h3>Première année d'activité</h3>
-          <p>
-            Pour les entreprises nouvellement créées, la première CFE est due l'année suivant la création de l'entreprise.
-          </p>
-          <p>
-            <strong>Exemple</strong> : Si vous créez votre entreprise en juin 2024, la première CFE sera due en 2025.
-          </p>
-
-          <h3>Avis d'imposition</h3>
-          <p>
-            Vous recevrez un avis d'imposition de l'administration fiscale avec :
-          </p>
-          <ul>
-            <li>Le montant de la CFE due</li>
-            <li>La date limite de paiement</li>
-            <li>Les modalités de paiement</li>
-          </ul>
-
-          <h2>Comment déclarer et payer la CFE ?</h2>
-          
-          <h3>Déclaration</h3>
-          <p>
-            La déclaration de CFE se fait généralement en ligne sur le site impots.gouv.fr, dans votre espace professionnel. Vous devez déclarer :
-          </p>
-          <ul>
-            <li>Vos locaux professionnels (ou travail à domicile)</li>
-            <li>La valeur locative</li>
-            <li>Vos activités</li>
-          </ul>
-
-          <h3>Paiement</h3>
-          <p>
-            Le paiement peut se faire :
-          </p>
-          <ul>
-            <li>En ligne sur impots.gouv.fr</li>
-            <li>Par virement bancaire</li>
-            <li>Par chèque (envoyé avec le talon de l'avis)</li>
-            <li>En espèces dans certains cas (limites)</li>
-          </ul>
-
-          <h2>Anticiper le montant de la CFE</h2>
-          <p>
-            Pour budgétiser vos charges, vous pouvez anticiper votre CFE de plusieurs façons :
-          </p>
-          
-          <h3>Consulter les montants moyens</h3>
-          <p>
-            Pour un traducteur travaillant à domicile, la CFE est généralement entre 100€ et 300€ par an. Ce montant peut varier selon votre commune.
-          </p>
-
-          <h3>Contacter le service des impôts</h3>
-          <p>
-            Vous pouvez contacter votre Service des Impôts des Entreprises (SIE) pour obtenir une estimation de votre CFE.
-          </p>
-
-          <h3>Consulter le site des impôts</h3>
-          <p>
-            Le site impots.gouv.fr propose des simulateurs et des informations sur les taux de CFE par commune.
-          </p>
-
-          <h2>CFE et autres charges pour traducteurs</h2>
-          <p>
-            La CFE s'ajoute aux autres charges que vous devez payer en tant que traducteur freelance :
-          </p>
-          <ul>
-            <li><strong>Cotisations sociales</strong> : URSSAF (si auto-entrepreneur) ou charges sociales (si entreprise individuelle)</li>
-            <li><strong>Impôts</strong> : impôt sur le revenu ou impôt sur les sociétés</li>
-            <li><strong>Autres taxes</strong> : CVAE (Cotisation sur la Valeur Ajoutée des Entreprises) si votre CA dépasse certains seuils</li>
+            <li><strong>Avis</strong> : mis en ligne en novembre dans votre espace professionnel sur impots.gouv.fr. Il n&apos;est plus envoyé par courrier : si vous n&apos;allez pas le chercher, personne ne vous préviendra.</li>
+            <li><strong>Échéance</strong> : 15 décembre (reportée au jour ouvrable suivant si elle tombe un week-end ou un jour férié).</li>
+            <li><strong>Paiement</strong> : en ligne ou par prélèvement (mensuel ou à l&apos;échéance). Le chèque n&apos;est plus la voie normale.</li>
+            <li><strong>Retard</strong> : majoration de 5 %.</li>
+            <li><strong>Acompte de juin</strong> : seulement si la CFE de l&apos;année précédente dépassait 3 000 €. Un traducteur indépendant n&apos;est en pratique jamais concerné.</li>
           </ul>
           <p>
-            Anticipez toutes ces charges pour bien gérer votre trésorerie.
+            Le plus simple : adhérer au prélèvement mensuel, qui étale la charge sur l&apos;année et supprime le risque d&apos;oubli.
           </p>
 
-          <h2>Erreurs fréquentes à éviter</h2>
+          <h2>La CFE parmi vos autres charges</h2>
+          <p>
+            En micro-entreprise, la CFE est la principale charge qui ne dépend pas de votre chiffre d&apos;affaires du mois. Elle s&apos;ajoute :
+          </p>
           <ul>
-            <li><strong>Oublier de déclarer la CFE</strong> : même si vous travaillez à domicile, vous devez déclarer</li>
-            <li><strong>Ne pas anticiper le paiement</strong> : la CFE est due même en cas de pertes, prévoyez-la dans votre budget</li>
-            <li><strong>Confondre exonération et dispense</strong> : vérifiez si vous êtes vraiment exonéré</li>
-            <li><strong>Oublier de mettre à jour votre déclaration</strong> : si vous changez de locaux ou d'activité</li>
-            <li><strong>Ne pas consulter les taux de votre commune</strong> : les taux varient, renseignez-vous</li>
-            <li><strong>Oublier la première année</strong> : la CFE est due dès la première année (sauf exonération)</li>
+            <li>aux <strong>cotisations sociales</strong> : 25,6 % du chiffre d&apos;affaires en 2026 pour une activité libérale non réglementée comme la traduction ;</li>
+            <li>à l&apos;<strong>impôt sur le revenu</strong>, ou au versement libératoire si vous l&apos;avez choisi ;</li>
+            <li>à la <strong>contribution à la formation professionnelle</strong>, qui ouvre droit au financement de formations par le FIF PL.</li>
+          </ul>
+          <p>
+            Intégrez-la dans le calcul de votre tarif : notre guide sur{' '}
+            <Link href="/tarif-traducteur" className="link-internal">le tarif du traducteur</Link>{' '}
+            montre comment partir de vos charges réelles, et le{' '}
+            <a href="https://www.outils-traduction.fr/calculateur-tarif-traduction/" className="link-internal" target="_blank" rel="noopener">
+              calculateur de tarif de traduction
+            </a>{' '}
+            fait le calcul pour vous.
+          </p>
+
+          <h2>Erreurs fréquentes</h2>
+          <ul>
+            <li><strong>Croire que la micro-entreprise exonère de CFE</strong> : faux, seul le seuil de 5 000 € de chiffre d&apos;affaires exonère de la cotisation minimum.</li>
+            <li><strong>Oublier la déclaration 1447-C-SD</strong> l&apos;année de création, au motif qu&apos;on est exonéré.</li>
+            <li><strong>Attendre un courrier</strong> : l&apos;avis n&apos;existe plus qu&apos;en ligne.</li>
+            <li><strong>Prendre la base minimum pour le montant dû</strong> : il faut lui appliquer le taux de la commune.</li>
+            <li><strong>Payer en retard</strong> : 5 % de majoration, pour un oubli.</li>
           </ul>
 
-          <h2>Checklist : gérer sa CFE</h2>
+          <h2>Sources</h2>
           <ul>
-            <li>✓ Vérifier si vous êtes exonéré (auto-entrepreneur, première année)</li>
-            <li>✓ Déclarer votre activité et vos locaux professionnels</li>
-            <li>✓ Consulter les taux de CFE de votre commune</li>
-            <li>✓ Anticiper le montant de votre CFE (budget 100-300€/an pour travail à domicile)</li>
-            <li>✓ Surveiller la réception de l'avis d'imposition (janvier-mai)</li>
-            <li>✓ Payer la CFE avant la date limite</li>
-            <li>✓ Conserver les justificatifs de paiement</li>
-            <li>✓ Mettre à jour votre déclaration en cas de changement</li>
-            <li>✓ Intégrer la CFE dans votre budget annuel</li>
-            <li>✓ Consulter un expert-comptable si nécessaire</li>
-          </ul>
-
-          <h2>Ressources utiles</h2>
-          <ul>
-            <li><strong>impots.gouv.fr</strong> : site officiel des impôts, simulateurs, déclarations</li>
-            <li><strong>Service des Impôts des Entreprises (SIE)</strong> : contactez votre SIE pour des questions spécifiques</li>
-            <li><strong>Mairie</strong> : renseignements sur les taux de CFE de votre commune</li>
-            <li><strong>Expert-comptable</strong> : conseil personnalisé pour optimiser vos charges</li>
+            <li>
+              <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23547" className="link-internal" target="_blank" rel="noopener">
+                Service-public : CFE, calcul et paiement
+              </a>
+            </li>
+            <li>
+              <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F32389" className="link-internal" target="_blank" rel="noopener">
+                Service-public : CFE des micro-entrepreneurs et des entreprises sans local
+              </a>
+            </li>
+            <li>
+              <a href="https://bofip.impots.gouv.fr/doctrine/BOI-IF-CFE-20-20-40-10" className="link-internal" target="_blank" rel="noopener">
+                BOFiP : cotisation minimum et exonération sous 5 000 €
+              </a>
+            </li>
           </ul>
 
           <h2>FAQ</h2>
@@ -273,7 +212,7 @@ export default function CFETraducteurFreelance() {
               Pour mieux gérer votre activité, consultez nos guides sur{' '}
               <Link href="/developper-son-activite/rentabilite" className="link-internal">la rentabilité</Link>,{' '}
               <Link href="/calcul-echeance-facture" className="link-internal">le calcul des échéances de facture</Link>, et{' '}
-              <Link href="/developper-son-activite/organisation-gestion" className="link-internal">l'organisation et la gestion</Link>.
+              <Link href="/developper-son-activite/organisation-gestion" className="link-internal">l&apos;organisation et la gestion</Link>.
             </p>
           </div>
         </div>
@@ -281,5 +220,3 @@ export default function CFETraducteurFreelance() {
     </>
   )
 }
-
-
