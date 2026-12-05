@@ -58,7 +58,7 @@ export default function DevenirInterpreteJudiciaire() {
             { label: 'Devenir interprète judiciaire' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Devenir interprète judiciaire ou interprète pour la police
           </h1>
 

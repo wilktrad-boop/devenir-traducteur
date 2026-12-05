@@ -49,7 +49,7 @@ export default function DevisTraduction() {
             { label: 'Devis traduction' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Devis traduction : comment rédiger un devis professionnel
           </h1>
 
@@ -221,16 +221,16 @@ export default function DevisTraduction() {
 
           <h2>Checklist : rédiger un devis de traduction</h2>
           <ul>
-            <li>✓ Inclure toutes les informations obligatoires (coordonnées, numéro, dates)</li>
-            <li>✓ Décrire précisément la prestation (langues, volume, type, délai)</li>
-            <li>✓ Calculer correctement le prix (HT et TTC)</li>
-            <li>✓ Mentionner les suppléments éventuels</li>
-            <li>✓ Préciser les conditions de paiement</li>
-            <li>✓ Ajouter les clauses essentielles (propriété intellectuelle, révision, annulation)</li>
-            <li>✓ Indiquer la date de validité du devis</li>
-            <li>✓ Vérifier les calculs et l'orthographe</li>
-            <li>✓ Demander une signature ou confirmation écrite</li>
-            <li>✓ Conserver une copie du devis signé</li>
+            <li>Inclure toutes les informations obligatoires (coordonnées, numéro, dates)</li>
+            <li>Décrire précisément la prestation (langues, volume, type, délai)</li>
+            <li>Calculer correctement le prix (HT et TTC)</li>
+            <li>Mentionner les suppléments éventuels</li>
+            <li>Préciser les conditions de paiement</li>
+            <li>Ajouter les clauses essentielles (propriété intellectuelle, révision, annulation)</li>
+            <li>Indiquer la date de validité du devis</li>
+            <li>Vérifier les calculs et l'orthographe</li>
+            <li>Demander une signature ou confirmation écrite</li>
+            <li>Conserver une copie du devis signé</li>
           </ul>
 
           <h2>FAQ</h2>

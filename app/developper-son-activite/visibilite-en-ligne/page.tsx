@@ -20,7 +20,7 @@ export default function VisibiliteEnLigne() {
           { label: 'Visibilité en ligne' },
         ]} />
 
-        <h1 className="text-4xl font-display font-bold text-stone-900 mb-6">
+        <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
           Développer sa visibilité en ligne
         </h1>
 

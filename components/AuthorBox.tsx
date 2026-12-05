@@ -12,7 +12,7 @@ export default function AuthorBox({ updated }: { updated: string }) {
   return (
     <p className="text-sm text-stone-600">
       Par{' '}
-      <Link href="/a-propos" className="font-medium text-stone-800 hover:text-primary-600 underline underline-offset-2 decoration-stone-300">
+      <Link href="/a-propos" className="font-medium text-stone-800 hover:text-primary-800 underline underline-offset-2 decoration-stone-300">
         Willy Paul
       </Link>
       , traducteur indépendant et formateur pour SFT Services · Mis à jour le{' '}

@@ -83,7 +83,7 @@ export default function DevenirTraducteurAssermente() {
             { label: 'Devenir traducteur assermenté' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Devenir traducteur assermenté : la procédure complète
           </h1>
 

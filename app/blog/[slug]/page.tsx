@@ -45,10 +45,10 @@ const mdxComponents = {
     <strong className="font-semibold text-stone-900" {...props} />
   ),
   blockquote: (props: React.HTMLAttributes<HTMLQuoteElement>) => (
-    <blockquote className="border-l-4 border-primary-300 pl-6 py-2 my-6 bg-primary-50/40 rounded-r-xl text-stone-600 italic" {...props} />
+    <blockquote className="border-l-2 border-stone-300 pl-5 my-6 text-stone-700" {...props} />
   ),
   a: (props: React.AnchorHTMLAttributes<HTMLAnchorElement>) => (
-    <a className="text-secondary-600 hover:text-secondary-700 font-medium underline decoration-secondary-300 hover:decoration-secondary-500 underline-offset-2" {...props} />
+    <a className="link-internal" {...props} />
   ),
 }
 
@@ -58,22 +58,14 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   if (!post) {
     return (
       <div className="container-custom py-12 text-center">
-        <h1 className="text-3xl font-display font-bold text-stone-900 mb-4">Article introuvable</h1>
-        <Link href="/blog" className="text-secondary-600 hover:text-secondary-700 font-medium">
+        <h1 className="text-3xl font-semibold font-display text-stone-900 mb-4">Article introuvable</h1>
+        <Link href="/blog" className="link-internal">
           Retour au blog
         </Link>
       </div>
     )
   }
 
-  const categoryColors: Record<string, string> = {
-    'Formation': 'bg-secondary-100 text-secondary-700',
-    'Business': 'bg-primary-100 text-primary-700',
-    'Outils': 'bg-blue-100 text-blue-700',
-    'Juridique': 'bg-purple-100 text-purple-700',
-    'Conseils': 'bg-stone-100 text-stone-700',
-  }
-  const colorClass = categoryColors[post.category] || categoryColors['Conseils']
 
   return (
     <div className="container-custom py-12">
@@ -87,27 +79,22 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
         </div>
 
         <div className="flex items-center gap-3 mb-4">
-          <span className={`text-xs font-semibold px-2.5 py-1 rounded-full ${colorClass}`}>
-            {post.category}
-          </span>
-          <time className="text-sm text-stone-500" dateTime={post.date}>
-            {new Date(post.date).toLocaleDateString('fr-FR', {
-              day: 'numeric',
-              month: 'long',
-              year: 'numeric',
-            })}
+          <span className="text-sm text-stone-500">{post.category}</span>
+          <span className="text-sm text-stone-400" aria-hidden="true">·</span>
+          <time className="text-sm text-stone-500 chiffre" dateTime={post.date}>
+            {new Date(post.date).toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric' })}
           </time>
           {post.author === 'Willy Paul' && (
             <span className="text-sm text-stone-500">
               · par{' '}
-              <Link href="/a-propos" className="font-medium text-stone-700 hover:text-primary-600 underline underline-offset-2 decoration-stone-300">
+              <Link href="/a-propos" className="font-medium text-stone-700 hover:text-primary-800 underline underline-offset-2 decoration-stone-300">
                 Willy Paul
               </Link>
             </span>
           )}
         </div>
 
-        <h1 className="text-3xl md:text-4xl font-bold font-display text-stone-900 mb-6">
+        <h1 className="text-3xl md:text-4xl font-semibold font-display text-stone-900 mb-6">
           {post.title}
         </h1>
 
@@ -121,7 +108,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       </article>
 
       <div className="mt-12 pt-8 border-t border-stone-200">
-        <Link href="/blog" className="text-secondary-600 hover:text-secondary-700 font-medium">
+        <Link href="/blog" className="link-internal">
           &larr; Retour au blog
         </Link>
       </div>

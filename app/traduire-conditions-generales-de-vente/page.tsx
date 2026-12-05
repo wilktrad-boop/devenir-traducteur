@@ -49,7 +49,7 @@ export default function TraduireConditionsGeneralesDeVente() {
             { label: 'Traduire des conditions générales de vente' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Traduire des conditions générales de vente : guide pratique
           </h1>
 
@@ -236,17 +236,17 @@ export default function TraduireConditionsGeneralesDeVente() {
 
           <h2>Checklist : traduire des CGV</h2>
           <ul>
-            <li>✓ Vérifier que vous avez l'expertise juridique requise</li>
-            <li>✓ Analyser le document source et identifier les enjeux</li>
-            <li>✓ Créer un glossaire terminologique complet</li>
-            <li>✓ Consulter des ressources juridiques officielles</li>
-            <li>✓ Traduire en préservant structure et cohérence</li>
-            <li>✓ Vérifier la cohérence terminologique dans tout le document</li>
-            <li>✓ Faire relire par un pair traducteur juridique</li>
-            <li>✓ Faire valider par un juriste du pays cible</li>
-            <li>✓ Intégrer toutes les corrections</li>
-            <li>✓ Documenter vos choix et conserver les versions</li>
-            <li>✓ Livrer avec glossaire et documentation</li>
+            <li>Vérifier que vous avez l'expertise juridique requise</li>
+            <li>Analyser le document source et identifier les enjeux</li>
+            <li>Créer un glossaire terminologique complet</li>
+            <li>Consulter des ressources juridiques officielles</li>
+            <li>Traduire en préservant structure et cohérence</li>
+            <li>Vérifier la cohérence terminologique dans tout le document</li>
+            <li>Faire relire par un pair traducteur juridique</li>
+            <li>Faire valider par un juriste du pays cible</li>
+            <li>Intégrer toutes les corrections</li>
+            <li>Documenter vos choix et conserver les versions</li>
+            <li>Livrer avec glossaire et documentation</li>
           </ul>
 
           <h2>Formation en traduction juridique</h2>

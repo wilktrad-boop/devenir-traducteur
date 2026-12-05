@@ -49,7 +49,7 @@ export default function FormationTraductionEnLigne() {
             { label: 'Formation traduction en ligne' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Formation traduction en ligne : guide pour choisir votre parcours
           </h1>
 
@@ -211,18 +211,18 @@ export default function FormationTraductionEnLigne() {
 
           <h2>Checklist : choisir une formation en ligne</h2>
           <ul>
-            <li>✓ Définir vos objectifs (reconversion, spécialisation, base générale)</li>
-            <li>✓ Évaluer votre niveau linguistique actuel</li>
-            <li>✓ Déterminer votre budget et votre disponibilité</li>
-            <li>✓ Rechercher plusieurs formations (universitaires, privées, MOOCs)</li>
-            <li>✓ Comparer les programmes et contenus</li>
-            <li>✓ Vérifier la reconnaissance et les certifications</li>
-            <li>✓ Consulter les avis d'anciens étudiants</li>
-            <li>✓ Vérifier l'inclusion des outils TAO</li>
-            <li>✓ Vérifier la présence de stages ou projets pratiques</li>
-            <li>✓ Tester la formation si possible (version d'essai)</li>
-            <li>✓ Vérifier les prérequis et votre éligibilité</li>
-            <li>✓ Comparer les coûts et ce qui est inclus</li>
+            <li>Définir vos objectifs (reconversion, spécialisation, base générale)</li>
+            <li>Évaluer votre niveau linguistique actuel</li>
+            <li>Déterminer votre budget et votre disponibilité</li>
+            <li>Rechercher plusieurs formations (universitaires, privées, MOOCs)</li>
+            <li>Comparer les programmes et contenus</li>
+            <li>Vérifier la reconnaissance et les certifications</li>
+            <li>Consulter les avis d'anciens étudiants</li>
+            <li>Vérifier l'inclusion des outils TAO</li>
+            <li>Vérifier la présence de stages ou projets pratiques</li>
+            <li>Tester la formation si possible (version d'essai)</li>
+            <li>Vérifier les prérequis et votre éligibilité</li>
+            <li>Comparer les coûts et ce qui est inclus</li>
           </ul>
 
           <h2>Alternatives et compléments</h2>

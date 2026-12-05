@@ -49,7 +49,7 @@ export default function TarifTraducteur() {
             { label: 'Tarif traducteur' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Tarif traducteur : comment fixer ses tarifs de traduction
           </h1>
 
@@ -178,16 +178,16 @@ export default function TarifTraducteur() {
 
           <h2>Checklist : fixer ses tarifs de traduction</h2>
           <ul>
-            <li>✓ Calculer tous vos coûts mensuels (outils, charges, formation)</li>
-            <li>✓ Définir votre revenu cible mensuel net</li>
-            <li>✓ Estimer votre productivité journalière en mots</li>
-            <li>✓ Calculer votre tarif minimum au mot</li>
-            <li>✓ Comparer avec les tarifs du marché dans votre domaine</li>
-            <li>✓ Définir des tarifs différenciés (agence vs direct, spécialisation, urgence)</li>
-            <li>✓ Prévoir des suppléments pour urgence et complexité</li>
-            <li>✓ Documenter vos tarifs (tableau, grille tarifaire)</li>
-            <li>✓ Communiquer clairement vos tarifs aux clients</li>
-            <li>✓ Réviser vos tarifs régulièrement (tous les 1-2 ans)</li>
+            <li>Calculer tous vos coûts mensuels (outils, charges, formation)</li>
+            <li>Définir votre revenu cible mensuel net</li>
+            <li>Estimer votre productivité journalière en mots</li>
+            <li>Calculer votre tarif minimum au mot</li>
+            <li>Comparer avec les tarifs du marché dans votre domaine</li>
+            <li>Définir des tarifs différenciés (agence vs direct, spécialisation, urgence)</li>
+            <li>Prévoir des suppléments pour urgence et complexité</li>
+            <li>Documenter vos tarifs (tableau, grille tarifaire)</li>
+            <li>Communiquer clairement vos tarifs aux clients</li>
+            <li>Réviser vos tarifs régulièrement (tous les 1-2 ans)</li>
           </ul>
 
           <h2>Exemples concrets de tarification</h2>

@@ -53,7 +53,7 @@ export default function DevenirTraducteurSansDiplome() {
             { label: 'Devenir traducteur sans diplôme' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Devenir traducteur sans diplôme : les deux voies reconnues
           </h1>
 

@@ -12,7 +12,7 @@ export default function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
         <span key={i}>
           {i > 0 && <span className="mx-2 text-stone-300">/</span>}
           {item.href ? (
-            <Link href={item.href} className="hover:text-primary-600 transition-colors">
+            <Link href={item.href} className="hover:text-primary-800 transition-colors">
               {item.label}
             </Link>
           ) : (

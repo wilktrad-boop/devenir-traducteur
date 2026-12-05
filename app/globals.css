@@ -2,21 +2,28 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+  Direction : le bureau du traducteur (papier, encre, épreuves relues).
+  Neutres chauds (stone), un seul accent : l'ambre foncé du logo (primary-700),
+  utilisé pour l'action principale et les soulignements de lien.
+  Signature : dates et montants clés en mono (classe .chiffre).
+*/
+
 @layer base {
   body {
     @apply text-stone-800 antialiased;
   }
 
   h1 {
-    @apply text-4xl font-bold text-stone-900 mb-6 font-display;
+    @apply text-4xl font-semibold text-stone-900 mb-6 font-display;
   }
 
   h2 {
-    @apply text-3xl font-semibold text-stone-800 mt-10 mb-5 font-display;
+    @apply text-3xl font-semibold text-stone-900 mt-10 mb-5 font-display;
   }
 
   h3 {
-    @apply text-2xl font-semibold text-stone-800 mt-8 mb-4 font-display;
+    @apply text-2xl font-semibold text-stone-900 mt-8 mb-4 font-display;
   }
 
   p {
@@ -24,7 +31,11 @@
   }
 
   a {
-    @apply text-secondary-600 hover:text-secondary-700 transition-colors;
+    @apply text-primary-800 transition-colors duration-150 hover:text-primary-900;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-primary-700;
   }
 }
 
@@ -34,15 +45,15 @@
   }
 
   .link-internal {
-    @apply text-secondary-600 hover:text-secondary-700 font-medium underline decoration-secondary-300 hover:decoration-secondary-500 underline-offset-2;
+    @apply text-stone-900 font-medium underline decoration-primary-300 underline-offset-2 hover:text-primary-800 hover:decoration-primary-700;
   }
 
   .card {
-    @apply bg-white rounded-2xl shadow-sm border border-stone-100 p-6 hover:shadow-md hover:border-primary-200 transition-all duration-200;
+    @apply bg-white rounded-2xl border border-stone-900/[0.08] p-6 transition-colors duration-150 hover:border-stone-900/20;
   }
 
   .hero-section {
-    @apply bg-gradient-to-b from-primary-50 via-white to-transparent pb-12 mb-12;
+    @apply border-b border-stone-900/[0.06] pb-12 mb-12;
     width: 100vw;
     margin-left: calc(-50vw + 50%);
     padding-left: calc(50vw - 50%);
@@ -51,6 +62,71 @@
   }
 
   .btn {
-    @apply inline-block px-6 py-3 bg-primary-500 text-white font-semibold rounded-xl hover:bg-primary-600 transition-colors shadow-sm hover:shadow-md;
+    @apply inline-flex items-center justify-center h-11 px-5 bg-primary-700 text-white font-medium rounded-lg no-underline transition-[background-color,transform] duration-150 hover:bg-primary-800 hover:text-white active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center h-11 px-5 bg-white text-stone-900 font-medium rounded-lg border border-stone-900/10 no-underline transition-[background-color,border-color,transform] duration-150 hover:bg-stone-100 hover:text-stone-900 active:scale-[0.98];
+  }
+
+  .chiffre {
+    @apply font-mono tabular-nums;
+  }
+
+  /* Styles de lecture : la classe .prose n'avait aucun style (pas de plugin typography). */
+  .prose :where(ul):not(:where(.not-prose, .not-prose *)) {
+    @apply list-disc pl-6 mb-6 space-y-2;
+  }
+
+  .prose :where(ol):not(:where(.not-prose, .not-prose *)) {
+    @apply list-decimal pl-6 mb-6 space-y-2;
+  }
+
+  .prose :where(li):not(:where(.not-prose, .not-prose *)) {
+    @apply text-stone-700 leading-7 pl-1;
+  }
+
+  .prose :where(li)::marker {
+    @apply text-stone-400;
+  }
+
+  .prose :where(li > ul, li > ol):not(:where(.not-prose, .not-prose *)) {
+    @apply mt-2 mb-0;
+  }
+
+  .prose :where(a:not([class])):not(:where(.not-prose, .not-prose *)) {
+    @apply text-stone-900 font-medium underline decoration-primary-300 underline-offset-2 hover:text-primary-800 hover:decoration-primary-700;
+  }
+
+  .prose :where(strong):not(:where(.not-prose, .not-prose *)) {
+    @apply font-semibold text-stone-900;
+  }
+
+  .prose :where(blockquote):not(:where(.not-prose, .not-prose *)) {
+    @apply border-l-2 border-stone-300 pl-5 my-6 text-stone-700;
+  }
+
+  .prose :where(hr):not(:where(.not-prose, .not-prose *)) {
+    @apply my-10 border-stone-900/10;
+  }
+
+  .prose :where(table):not(:where(.not-prose, .not-prose *)) {
+    @apply w-full my-6 text-sm border-collapse;
+  }
+
+  .prose :where(th):not(:where(.not-prose, .not-prose *)) {
+    @apply text-left font-semibold text-stone-900 border-b border-stone-900/15 py-2 pr-4 align-bottom;
+  }
+
+  .prose :where(td):not(:where(.not-prose, .not-prose *)) {
+    @apply border-b border-stone-900/[0.08] py-2 pr-4 align-top text-stone-700 tabular-nums;
+  }
+
+  .prose :where(code):not(:where(.not-prose, .not-prose *)) {
+    @apply font-mono text-[0.9em] bg-stone-100 rounded px-1 py-0.5;
+  }
+
+  .prose :where(h4):not(:where(.not-prose, .not-prose *)) {
+    @apply text-lg font-semibold text-stone-900 mt-6 mb-2;
   }
 }

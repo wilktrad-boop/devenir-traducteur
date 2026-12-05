@@ -49,7 +49,7 @@ export default function CVTraducteur() {
             { label: 'CV traducteur' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             CV traducteur : comment rédiger un CV efficace
           </h1>
 
@@ -229,16 +229,16 @@ export default function CVTraducteur() {
 
           <h2>Checklist : rédiger un CV de traducteur</h2>
           <ul>
-            <li>✓ Inclure toutes les informations de contact</li>
-            <li>✓ Rédiger un profil professionnel accrocheur (3-4 lignes)</li>
-            <li>✓ Mettre en avant vos spécialisations en haut du CV</li>
-            <li>✓ Détaillez votre expérience avec types de textes et volumes</li>
-            <li>✓ Mentionner vos outils TAO et compétences techniques</li>
-            <li>✓ Préciser votre niveau de maîtrise pour chaque langue</li>
-            <li>✓ Adapter le CV selon le type de client visé</li>
-            <li>✓ Vérifier l'orthographe et la grammaire (plusieurs relectures)</li>
-            <li>✓ Mettre à jour régulièrement</li>
-            <li>✓ Créer un portfolio complémentaire si possible</li>
+            <li>Inclure toutes les informations de contact</li>
+            <li>Rédiger un profil professionnel accrocheur (3-4 lignes)</li>
+            <li>Mettre en avant vos spécialisations en haut du CV</li>
+            <li>Détaillez votre expérience avec types de textes et volumes</li>
+            <li>Mentionner vos outils TAO et compétences techniques</li>
+            <li>Préciser votre niveau de maîtrise pour chaque langue</li>
+            <li>Adapter le CV selon le type de client visé</li>
+            <li>Vérifier l'orthographe et la grammaire (plusieurs relectures)</li>
+            <li>Mettre à jour régulièrement</li>
+            <li>Créer un portfolio complémentaire si possible</li>
           </ul>
 
           <h2>Portfolio traducteur : complément au CV</h2>

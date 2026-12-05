@@ -21,7 +21,7 @@ export default function DevelopperSonActivite() {
           ]} />
         </div>
 
-        <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+        <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
           Développer son activité de traduction
         </h1>
 
@@ -34,7 +34,7 @@ export default function DevelopperSonActivite() {
 
       <div className="grid md:grid-cols-2 gap-6 mb-12">
         <Link href="/tarif-traducteur" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Tarif traducteur
           </h2>
           <p className="text-stone-600">
@@ -43,7 +43,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/devis-traduction" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Devis traduction
           </h2>
           <p className="text-stone-600">
@@ -52,7 +52,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/temoignage-clients" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Témoignage clients
           </h2>
           <p className="text-stone-600">
@@ -61,7 +61,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/cv-traducteur" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             CV traducteur
           </h2>
           <p className="text-stone-600">
@@ -70,7 +70,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/logo-traducteur" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Logo traducteur
           </h2>
           <p className="text-stone-600">
@@ -79,7 +79,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/scammer-traduction" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Scammer traduction
           </h2>
           <p className="text-stone-600">
@@ -88,7 +88,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/calcul-echeance-facture" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Calcul échéance facture
           </h2>
           <p className="text-stone-600">
@@ -97,7 +97,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/cfe-traducteur-freelance" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             CFE traducteur freelance
           </h2>
           <p className="text-stone-600">
@@ -106,7 +106,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/developper-son-activite/rentabilite" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Comprendre la rentabilité
           </h2>
           <p className="text-stone-600">
@@ -116,7 +116,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/developper-son-activite/trouver-clients" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Trouver ses premiers clients
           </h2>
           <p className="text-stone-600">
@@ -126,7 +126,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/developper-son-activite/visibilite-en-ligne" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Visibilité en ligne
           </h2>
           <p className="text-stone-600">
@@ -136,7 +136,7 @@ export default function DevelopperSonActivite() {
         </Link>
 
         <Link href="/developper-son-activite/organisation-gestion" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Organisation et gestion du quotidien
           </h2>
           <p className="text-stone-600">

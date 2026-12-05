@@ -35,10 +35,10 @@ export default function Navigation() {
   }
 
   return (
-    <nav className="bg-white/80 backdrop-blur-md border-b border-stone-100 sticky top-0 z-50 shadow-sm">
+    <nav className="bg-stone-50 border-b border-stone-900/[0.08] sticky top-0 z-50">
       <div className="container-custom">
         <div className="flex items-center justify-between h-16">
-          <Link href="/" className="text-2xl font-bold font-display text-primary-700 hover:text-primary-800">
+          <Link href="/" className="text-xl font-semibold font-display text-primary-800 hover:text-primary-900">
             Devenir Traducteur
           </Link>
 
@@ -49,20 +49,20 @@ export default function Navigation() {
             <div className="relative group">
               <Link
                 href="/se-former"
-                className="text-stone-700 hover:text-primary-600 font-medium transition-colors flex items-center gap-1"
+                className="text-stone-700 hover:text-stone-900 text-[15px] font-medium transition-colors flex items-center gap-1"
               >
                 Se former
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 9l-7 7-7-7" />
                 </svg>
               </Link>
-              <div className="absolute top-full left-0 mt-1 w-64 bg-white rounded-2xl shadow-xl border border-stone-100 hidden group-hover:block z-50">
+              <div className="absolute top-full left-0 mt-1 w-64 bg-white rounded-xl shadow-[0_8px_24px_rgba(0,0,0,0.06)] border border-stone-900/[0.08] hidden group-hover:block z-50">
                 <div className="py-2 px-1">
                   {seFormerLinks.map((link) => (
                     <Link
                       key={link.href}
                       href={link.href}
-                      className="block px-4 py-2.5 text-sm text-stone-700 hover:bg-primary-50 hover:text-primary-700 rounded-lg transition-colors"
+                      className="block px-3 py-2 text-sm text-stone-700 hover:bg-stone-100 hover:text-stone-900 rounded-lg transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -75,20 +75,20 @@ export default function Navigation() {
             <div className="relative group">
               <Link
                 href="/developper-son-activite"
-                className="text-stone-700 hover:text-primary-600 font-medium transition-colors flex items-center gap-1"
+                className="text-stone-700 hover:text-stone-900 text-[15px] font-medium transition-colors flex items-center gap-1"
               >
                 Développer son activité
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 9l-7 7-7-7" />
                 </svg>
               </Link>
-              <div className="absolute top-full left-0 mt-1 w-64 bg-white rounded-2xl shadow-xl border border-stone-100 hidden group-hover:block z-50">
+              <div className="absolute top-full left-0 mt-1 w-64 bg-white rounded-xl shadow-[0_8px_24px_rgba(0,0,0,0.06)] border border-stone-900/[0.08] hidden group-hover:block z-50">
                 <div className="py-2 px-1">
                   {developperLinks.map((link) => (
                     <Link
                       key={link.href}
                       href={link.href}
-                      className="block px-4 py-2.5 text-sm text-stone-700 hover:bg-primary-50 hover:text-primary-700 rounded-lg transition-colors"
+                      className="block px-3 py-2 text-sm text-stone-700 hover:bg-stone-100 hover:text-stone-900 rounded-lg transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -99,7 +99,7 @@ export default function Navigation() {
 
             <Link
               href="/blog"
-              className="text-stone-700 hover:text-primary-600 font-medium transition-colors"
+              className="text-stone-700 hover:text-stone-900 text-[15px] font-medium transition-colors"
             >
               Blog
             </Link>
@@ -108,16 +108,16 @@ export default function Navigation() {
           {/* Hamburger button */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="md:hidden p-2 text-stone-600 hover:text-primary-600 transition-colors"
+            className="md:hidden p-2 text-stone-600 hover:text-stone-900 transition-colors"
             aria-label="Menu"
           >
             {mobileOpen ? (
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 18L18 6M6 6l12 12" />
               </svg>
             ) : (
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 6h16M4 12h16M4 18h16" />
               </svg>
             )}
           </button>
@@ -126,23 +126,23 @@ export default function Navigation() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-stone-100 bg-white/95 backdrop-blur-md">
+        <div className="md:hidden border-t border-stone-100 bg-stone-50">
           <div className="container-custom py-4 space-y-1">
 
             {/* Se former mobile */}
             <div>
               <button
                 onClick={() => toggleMobileDropdown('former')}
-                className="w-full flex items-center justify-between px-3 py-3 text-stone-700 font-medium rounded-lg hover:bg-primary-50"
+                className="w-full flex items-center justify-between px-3 py-3 text-stone-700 font-medium rounded-lg hover:bg-stone-100"
               >
                 Se former
                 <svg className={`w-4 h-4 transition-transform ${mobileDropdown === 'former' ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 9l-7 7-7-7" />
                 </svg>
               </button>
               {mobileDropdown === 'former' && (
                 <div className="pl-4 space-y-1">
-                  <Link href="/se-former" onClick={() => setMobileOpen(false)} className="block px-3 py-2 text-sm font-medium text-primary-700 rounded-lg hover:bg-primary-50">
+                  <Link href="/se-former" onClick={() => setMobileOpen(false)} className="block px-3 py-2 text-sm font-medium text-stone-900 rounded-lg hover:bg-stone-100">
                     Vue d&apos;ensemble
                   </Link>
                   {seFormerLinks.map((link) => (
@@ -150,7 +150,7 @@ export default function Navigation() {
                       key={link.href}
                       href={link.href}
                       onClick={() => setMobileOpen(false)}
-                      className="block px-3 py-2 text-sm text-stone-600 rounded-lg hover:bg-primary-50 hover:text-primary-700"
+                      className="block px-3 py-2 text-sm text-stone-600 rounded-lg hover:bg-stone-100 hover:text-stone-900"
                     >
                       {link.label}
                     </Link>
@@ -163,16 +163,16 @@ export default function Navigation() {
             <div>
               <button
                 onClick={() => toggleMobileDropdown('developper')}
-                className="w-full flex items-center justify-between px-3 py-3 text-stone-700 font-medium rounded-lg hover:bg-primary-50"
+                className="w-full flex items-center justify-between px-3 py-3 text-stone-700 font-medium rounded-lg hover:bg-stone-100"
               >
                 Développer son activité
                 <svg className={`w-4 h-4 transition-transform ${mobileDropdown === 'developper' ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 9l-7 7-7-7" />
                 </svg>
               </button>
               {mobileDropdown === 'developper' && (
                 <div className="pl-4 space-y-1">
-                  <Link href="/developper-son-activite" onClick={() => setMobileOpen(false)} className="block px-3 py-2 text-sm font-medium text-primary-700 rounded-lg hover:bg-primary-50">
+                  <Link href="/developper-son-activite" onClick={() => setMobileOpen(false)} className="block px-3 py-2 text-sm font-medium text-stone-900 rounded-lg hover:bg-stone-100">
                     Vue d&apos;ensemble
                   </Link>
                   {developperLinks.map((link) => (
@@ -180,7 +180,7 @@ export default function Navigation() {
                       key={link.href}
                       href={link.href}
                       onClick={() => setMobileOpen(false)}
-                      className="block px-3 py-2 text-sm text-stone-600 rounded-lg hover:bg-primary-50 hover:text-primary-700"
+                      className="block px-3 py-2 text-sm text-stone-600 rounded-lg hover:bg-stone-100 hover:text-stone-900"
                     >
                       {link.label}
                     </Link>
@@ -192,7 +192,7 @@ export default function Navigation() {
             <Link
               href="/blog"
               onClick={() => setMobileOpen(false)}
-              className="block px-3 py-3 text-stone-700 font-medium rounded-lg hover:bg-primary-50"
+              className="block px-3 py-3 text-stone-700 font-medium rounded-lg hover:bg-stone-100"
             >
               Blog
             </Link>

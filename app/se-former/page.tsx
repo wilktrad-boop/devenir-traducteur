@@ -21,7 +21,7 @@ export default function SeFormer() {
           ]} />
         </div>
 
-        <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+        <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
           Se former au métier de traducteur
         </h1>
 
@@ -34,7 +34,7 @@ export default function SeFormer() {
 
       <div className="grid md:grid-cols-2 gap-6 mb-12">
         <Link href="/formation-traduction-en-ligne" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Formation traduction en ligne
           </h2>
           <p className="text-stone-600">
@@ -43,7 +43,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/formation-traducteur-cned" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Formation traducteur CNED
           </h2>
           <p className="text-stone-600">
@@ -52,7 +52,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/traduire-conditions-generales-de-vente" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Traduire des conditions générales de vente
           </h2>
           <p className="text-stone-600">
@@ -61,7 +61,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/se-former/decouvrir-le-metier" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Découvrir le métier de traducteur
           </h2>
           <p className="text-stone-600">
@@ -71,7 +71,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/se-former/formations-possibles" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Formations possibles
           </h2>
           <p className="text-stone-600">
@@ -81,7 +81,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/se-former/choisir-specialisation" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Choisir sa spécialisation
           </h2>
           <p className="text-stone-600">
@@ -91,7 +91,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/se-former/competences-cles" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Compétences clés
           </h2>
           <p className="text-stone-600">
@@ -101,7 +101,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/se-former/outils-traducteur" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Outils du traducteur
           </h2>
           <p className="text-stone-600">
@@ -111,7 +111,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/devenir-traducteur-assermente" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Devenir traducteur assermenté
           </h2>
           <p className="text-stone-600">
@@ -121,7 +121,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/devenir-interprete-judiciaire" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Devenir interprète judiciaire
           </h2>
           <p className="text-stone-600">
@@ -131,7 +131,7 @@ export default function SeFormer() {
         </Link>
 
         <Link href="/devenir-traducteur-sans-diplome" className="card group">
-          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-600 transition-colors">
+          <h2 className="text-2xl font-display font-semibold text-stone-900 mb-3 group-hover:text-primary-800 transition-colors">
             Devenir traducteur sans diplôme
           </h2>
           <p className="text-stone-600">

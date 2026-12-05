@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Inter, Source_Serif_4 } from 'next/font/google'
+import { Inter, Source_Serif_4, IBM_Plex_Mono } from 'next/font/google'
 import './globals.css'
 import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
@@ -7,6 +7,7 @@ import { SITE_URL } from '@/lib/seo'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const sourceSerif = Source_Serif_4({ subsets: ['latin'], variable: '--font-display' })
+const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-mono' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,7 +22,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
-      <body className={`${inter.variable} ${sourceSerif.variable} min-h-screen flex flex-col font-sans bg-stone-50`}>
+      <body className={`${inter.variable} ${sourceSerif.variable} ${plexMono.variable} min-h-screen flex flex-col font-sans bg-stone-50`}>
         <Navigation />
         <main className="flex-grow">
           {children}

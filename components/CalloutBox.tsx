@@ -1,19 +1,16 @@
+// Encadré de renvoi en fin de page. La variante est conservée pour compatibilité,
+// mais les deux rendent le même encadré sobre : la couleur reste au contenu.
 export default function CalloutBox({
   title,
   children,
-  variant = 'primary',
 }: {
   title: string
   children: React.ReactNode
   variant?: 'primary' | 'secondary'
 }) {
-  const colors = variant === 'primary'
-    ? 'bg-primary-50/60 border-l-primary-400'
-    : 'bg-secondary-50/60 border-l-secondary-400'
-
   return (
-    <div className={`rounded-2xl p-8 border-l-4 ${colors}`}>
-      <h2 className="text-xl font-display font-semibold text-stone-900 mb-3">
+    <div className="rounded-2xl border border-stone-900/[0.08] bg-white p-6 md:p-8">
+      <h2 className="text-xl font-display font-semibold text-stone-900 mt-0 mb-3">
         {title}
       </h2>
       <div className="text-stone-700">

@@ -46,7 +46,7 @@ export default function FormationTraducteurCNED() {
             { label: 'Formation traducteur CNED' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Formation traducteur CNED : ce qui existe vraiment, et les alternatives
           </h1>
 

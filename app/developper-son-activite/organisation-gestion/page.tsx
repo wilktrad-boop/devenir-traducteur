@@ -19,7 +19,7 @@ export default function OrganisationGestion() {
           { label: 'Organisation et gestion' },
         ]} />
 
-        <h1 className="text-4xl font-display font-bold text-stone-900 mb-6">
+        <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
           Organisation et gestion du quotidien
         </h1>
 

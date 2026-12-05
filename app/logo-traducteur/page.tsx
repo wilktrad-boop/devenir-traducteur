@@ -49,7 +49,7 @@ export default function LogoTraducteur() {
             { label: 'Logo traducteur' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Logo traducteur : créer une identité visuelle professionnelle
           </h1>
 
@@ -232,16 +232,16 @@ export default function LogoTraducteur() {
 
           <h2>Checklist : créer une identité visuelle</h2>
           <ul>
-            <li>✓ Définir votre style et votre cible</li>
-            <li>✓ Choisir 2-3 couleurs professionnelles</li>
-            <li>✓ Sélectionner 1-2 polices de caractères</li>
-            <li>✓ Créer votre logo (Canva, Figma, ou graphiste)</li>
-            <li>✓ Tester le logo dans différents contextes (petit, grand, noir et blanc)</li>
-            <li>✓ Créer une charte graphique simple</li>
-            <li>✓ Documenter votre charte (couleurs, polices)</li>
-            <li>✓ Utiliser votre identité de manière cohérente sur tous les supports</li>
-            <li>✓ Conserver les fichiers sources (format vectoriel)</li>
-            <li>✓ Mettre à jour régulièrement si nécessaire</li>
+            <li>Définir votre style et votre cible</li>
+            <li>Choisir 2-3 couleurs professionnelles</li>
+            <li>Sélectionner 1-2 polices de caractères</li>
+            <li>Créer votre logo (Canva, Figma, ou graphiste)</li>
+            <li>Tester le logo dans différents contextes (petit, grand, noir et blanc)</li>
+            <li>Créer une charte graphique simple</li>
+            <li>Documenter votre charte (couleurs, polices)</li>
+            <li>Utiliser votre identité de manière cohérente sur tous les supports</li>
+            <li>Conserver les fichiers sources (format vectoriel)</li>
+            <li>Mettre à jour régulièrement si nécessaire</li>
           </ul>
 
           <h2>Outils recommandés</h2>

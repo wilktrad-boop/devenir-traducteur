@@ -50,7 +50,7 @@ export default function TemoignageClients() {
             { label: 'Témoignage clients' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Témoignage clients : comment obtenir des avis pour votre activité
           </h1>
 
@@ -199,16 +199,16 @@ export default function TemoignageClients() {
 
           <h2>Checklist : obtenir des témoignages clients</h2>
           <ul>
-            <li>✓ Identifier les clients satisfaits et représentatifs</li>
-            <li>✓ Choisir le bon moment (après livraison réussie)</li>
-            <li>✓ Préparer une demande personnalisée et respectueuse</li>
-            <li>✓ Proposer de guider avec des questions si nécessaire</li>
-            <li>✓ Respecter un refus sans insister</li>
-            <li>✓ Demander l'autorisation avant de publier</li>
-            <li>✓ Vérifier l'orthographe et la grammaire (avec accord du client)</li>
-            <li>✓ Remercier le client pour sa contribution</li>
-            <li>✓ Afficher les témoignages sur votre site et réseaux</li>
-            <li>✓ Renouveler régulièrement vos témoignages</li>
+            <li>Identifier les clients satisfaits et représentatifs</li>
+            <li>Choisir le bon moment (après livraison réussie)</li>
+            <li>Préparer une demande personnalisée et respectueuse</li>
+            <li>Proposer de guider avec des questions si nécessaire</li>
+            <li>Respecter un refus sans insister</li>
+            <li>Demander l'autorisation avant de publier</li>
+            <li>Vérifier l'orthographe et la grammaire (avec accord du client)</li>
+            <li>Remercier le client pour sa contribution</li>
+            <li>Afficher les témoignages sur votre site et réseaux</li>
+            <li>Renouveler régulièrement vos témoignages</li>
           </ul>
 
           <h2>Alternatives aux témoignages écrits</h2>

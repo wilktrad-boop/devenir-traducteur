@@ -49,7 +49,7 @@ export default function ScammerTraduction() {
             { label: 'Scammer traduction' },
           ]} />
 
-          <h1 className="text-4xl font-bold font-display text-stone-900 mb-6">
+          <h1 className="text-4xl font-semibold font-display text-stone-900 mb-6">
             Scammer traduction : comment repérer et éviter les arnaques
           </h1>
 
@@ -206,22 +206,22 @@ export default function ScammerTraduction() {
 
           <h2>Checklist : sécuriser un projet de traduction</h2>
           <ul>
-            <li>✓ Vérifier l'identité du client (SIRET, site web, avis)</li>
-            <li>✓ Établir un devis signé avant de commencer</li>
-            <li>✓ Demander un acompte (30-50%) pour les nouveaux clients</li>
-            <li>✓ Ne pas fournir d'échantillons gratuits de traduction</li>
-            <li>✓ Utiliser des moyens de paiement sécurisés (virement bancaire)</li>
-            <li>✓ Pour les chèques, attendre l'encaissement effectif</li>
-            <li>✓ Livrer progressivement pour les gros projets</li>
-            <li>✓ Conserver toutes les preuves (emails, documents)</li>
-            <li>✓ Ne jamais payer pour recevoir un paiement</li>
-            <li>✓ Rester vigilant aux signaux d'alerte</li>
+            <li>Vérifier l'identité du client (SIRET, site web, avis)</li>
+            <li>Établir un devis signé avant de commencer</li>
+            <li>Demander un acompte (30-50%) pour les nouveaux clients</li>
+            <li>Ne pas fournir d'échantillons gratuits de traduction</li>
+            <li>Utiliser des moyens de paiement sécurisés (virement bancaire)</li>
+            <li>Pour les chèques, attendre l'encaissement effectif</li>
+            <li>Livrer progressivement pour les gros projets</li>
+            <li>Conserver toutes les preuves (emails, documents)</li>
+            <li>Ne jamais payer pour recevoir un paiement</li>
+            <li>Rester vigilant aux signaux d'alerte</li>
           </ul>
 
           <h2>Exemples concrets d'arnaques</h2>
           
           <h3>Exemple 1 : L'arnaque du chèque en trop</h3>
-          <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-500 my-6">
+          <div className="bg-red-50 p-6 rounded-xl border border-red-200 my-6">
             <p className="mb-2"><strong>Scénario :</strong></p>
             <p className="mb-2">
               Un client vous contacte pour un projet de 1000€. Il vous envoie un chèque de 2000€ en expliquant qu'il s'est trompé, et vous demande de rembourser les 1000€ de différence par virement. Vous remboursez, puis le chèque se révèle faux.
@@ -230,7 +230,7 @@ export default function ScammerTraduction() {
           </div>
 
           <h3>Exemple 2 : L'arnaque du paiement d'avance</h3>
-          <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-500 my-6">
+          <div className="bg-red-50 p-6 rounded-xl border border-red-200 my-6">
             <p className="mb-2"><strong>Scénario :</strong></p>
             <p className="mb-2">
               Un client vous dit qu'il a envoyé votre paiement, mais qu'il est "bloqué" et que vous devez payer 200€ de "frais de déblocage" pour le recevoir. Une fois payé, le client disparaît.
