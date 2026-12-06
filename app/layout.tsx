@@ -22,6 +22,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
+      <head>
+        <script src="https://mesure.timevo.io/api/script.js" data-site-id="0542c3c0cd83" defer />
+      </head>
       <body className={`${inter.variable} ${sourceSerif.variable} ${plexMono.variable} min-h-screen flex flex-col font-sans bg-stone-50`}>
         <Navigation />
         <main className="flex-grow">
