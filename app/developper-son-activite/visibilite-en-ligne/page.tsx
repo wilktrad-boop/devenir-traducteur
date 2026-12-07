@@ -91,6 +91,12 @@ export default function VisibiliteEnLigne() {
         <p>
           Un site web bien conçu renforce votre crédibilité et peut être une source importante de clients directs.
         </p>
+        <p>
+          L'hébergement ne demande pas un gros budget : un hébergeur comme{' '}
+          <a href="https://www.hostinger.com/fr?REFERRALCODE=BQVWILKTRNHO" target="_blank" rel="sponsored noopener">Hostinger</a>{' '}
+          propose des offres à quelques euros par mois, avec le nom de domaine offert sur les formules annuelles,
+          un créateur de site sans code et WordPress installable en un clic (lien d'affiliation).
+        </p>
 
         <h2>Optimiser pour les moteurs de recherche</h2>
         <p>
