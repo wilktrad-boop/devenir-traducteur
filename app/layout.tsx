@@ -11,6 +11,9 @@ const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], var
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  other: {
+    'linkuma-site-verification': 'linkuma-verif-a1683ada184dbfebb313f4ee',
+  },
   title: 'Devenir Traducteur - Guide complet pour se former et développer son activité',
   description: 'Ressource pédagogique pour celles et ceux qui veulent devenir traducteur ou traductrice. Guides et conseils pour se former et développer son activité.',
 }
